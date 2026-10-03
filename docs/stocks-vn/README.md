@@ -10,7 +10,7 @@ Không thuộc phạm vi: phương pháp crypto/forex/tiết kiệm — xem doma
 
 ## Topics
 
-_(chưa có knowledge doc nào)_
+- [CONCEPTS-101 — Thuật ngữ & từ viết tắt](knowledge/CONCEPTS-101.md) — bảng chú giải 101: tổ chức, chỉ số, loại lệnh, valuation, technical, settlement.
 
 ## Quy ước đặt tên
 
@@ -19,4 +19,4 @@ _(chưa có knowledge doc nào)_
 - Tài liệu phân tích định kỳ (dated docs, state) thuộc control plane: `../../docs-harness/stocks-vn/`.
 - Mindsets riêng cho domain nằm ở `mindsets/` — mỗi mindset 1 doc evergreen theo quy ước trong `mindsets/README.md`.
 - Sector folders theo nhóm ngành (vd `banking/` — ngân hàng, có `banks/`, `mindsets/`); dated sector analysis thuộc control plane.
-- Reference facts về thị trường VN (sessions, lịch giao dịch, lot/tick, settlement...) nằm ở `market-facts/` — facts only, không phải phương pháp.
+- Reference facts về thị trường VN (sessions, lịch giao dịch, lot/tick, settlement...) nằm ở `knowledge/market-facts/` — facts only, không phải phương pháp.
