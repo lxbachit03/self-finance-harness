@@ -6,11 +6,12 @@ Top-Down entry point: read this file first for harness state; load deeper conten
 
 | Domain | Folder | Status | Agent role |
 |--------|--------|--------|------------|
-| trading-analysis | `docs-harness/trading-analysis/` | planned | Phân tích giao dịch, cải thiện phương pháp |
-| personal-finance | `docs-harness/personal-finance/` | planned | Quản lý tài chính cá nhân |
-| market-news | `docs-harness/market-news/` | planned | Tin tức VN/thế giới, chỉ báo, dòng tiền |
+| savings | `docs-harness/savings/` | scaffolded | Lãi suất, kỳ hạn, phân bổ tiền gửi tiết kiệm VN |
+| stocks-vn | `docs-harness/stocks-vn/` | scaffolded | Phân tích cổ phiếu, dòng tiền, chỉ số thị trường VN |
+| crypto | `docs-harness/crypto/` | scaffolded | Market cycles, on-chain, stablecoin yield, quản trị vị thế |
+| forex | `docs-harness/forex/` | scaffolded | Majors, USD/VND, macro tác động đến hướng USD |
 
-Domains are created only when work actually starts — none scaffolded yet.
+Each domain folder has a `README.md` defining scope, agent role, and dated-doc output convention. Dated docs and subfolders are added only when work actually starts. (2026-10-03: 4 domains mới thay thế trading-analysis / personal-finance / market-news theo yêu cầu user.)
 
 ## Harness documentation
 
@@ -27,8 +28,8 @@ Domains are created only when work actually starts — none scaffolded yet.
 
 ## Quick state
 
-- Active domains: 0 (3 planned)
+- Active domains: 4 (scaffolded, chưa có dated doc)
 - Skills: 7
 - Layers: layer-1 agents (1 instruction active: `gemini-3.8-flash-high`), layer-2 hooks (1 hook: `Jev`)
 - Output convention: dated analysis documents per domain, in Vietnamese
-- Last improvement: 2026-10-03 (layers structure)
+- Last improvement: 2026-10-03 (knowledge base docs/: 4 domain folders mirror, cross-link 2 chiều)

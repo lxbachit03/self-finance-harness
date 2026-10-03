@@ -24,7 +24,7 @@ Harness folder: `docs-harness/` — "harness repo" means this folder, not the gi
 
 ## Conventions
 
-- `docs-harness/` is organized by domain folders (e.g. `trading-analysis/`, `personal-finance/`, `market-news/`); domains are added only when work actually starts — do not scaffold empty domains.
+- `docs-harness/` is organized by domain folders (`savings/`, `stocks-vn/`, `crypto/`, `forex/`); each domain has a `README.md` defining scope and output convention; subfolders and dated docs are added only when work actually starts.
 - Periodic analysis output goes in its domain folder as a dated document; index and summary state live in `INDEX.md`.
 - On harness status check: read `docs-harness/INDEX.md` and report current state from it.
 - Commits require explicit user approval.

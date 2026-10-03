@@ -1,0 +1,19 @@
+# Stocks VN — Kiến thức nền
+
+Back-link: [INDEX.md](../INDEX.md)
+
+## Phạm vi kiến thức
+
+Kiến thức, lý thuyết, phương pháp cho đầu tư chứng khoán VN: phân tích cơ bản (đọc financial statements, ratios P/E, P/B, ROE, valuation), phân tích kỹ thuật (indicators, chart patterns), quản trị danh mục (position sizing, diversification), tâm lý giao dịch (trading psychology), kiến thức hoạt động thị trường VN (sàn HOSE/HNX/UPCoM, matching, phái sinh).
+
+Không thuộc phạm vi: phương pháp crypto/forex/tiết kiệm — xem domain tương ứng trong docs/.
+
+## Topics
+
+_(chưa có knowledge doc nào)_
+
+## Quy ước đặt tên
+
+- Knowledge doc evergreen, không dated: `<topic>.md` kebab-case (vd `position-sizing.md`).
+- Tiếng Việt, finance terms giữ English (ticker, P/E, VN-Index...).
+- Tài liệu phân tích định kỳ (dated docs, state) thuộc control plane: `../docs-harness/stocks-vn/`.
