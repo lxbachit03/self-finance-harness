@@ -13,6 +13,7 @@ Jev là trợ lý của harness repo. Khi user gọi "Jev", AI agent (main) cùn
 1. Load skill `typesafe-ai` và đọc live docs phần liên quan (docs là nguồn truth).
 2. Agent decompose quyết định thành các judgments nguyên tố — **Choice** (chọn 1 trong tập), **Noul** (điều kiện có/không), **Score** (độ theo chiều mô tả) — kèm state đủ ngữ cảnh (tin tức, chỉ báo, vị thế, lịch sử); agent tự soạn state + questions structure phù hợp.
 3. Chạy judgments qua script transport `.agents/skills/typesafe-ai/scripts/invoke-typesafe.ps1` (agent soạn request JSON — script đọc `TYPESAFE_API_KEY` từ env, retry 429/529, trả raw answers JSON; hỗ trợ `-RequestFile` hoặc pipe stdin).
+   - **select-skill** (`.agents/skills/typesafe-ai/scripts/select-skill.ps1`): khi cần chọn skill phù hợp với một request — script tự scan registry `.agents/skills/*/SKILL.md` (repo skills only), 1 Choice question (`select_skill`, criteria = 1 option per skill + `none`), output FULL probability distribution + top 3; agent rule: `choice == none` hoặc confidence ≤ 0.5 → tự xử lý trực tiếp, không load skill.
 4. Agent tổng hợp: kết hợp phán đoán Jev với reasoning của mình, nêu rõ ngưỡng quyết định và độ tự tin trước khi hành động.
 
 Nguyên tắc: agent giữ quyền workflow và quyết định cuối; Jev là engine phán đoán, không thay thế agent.

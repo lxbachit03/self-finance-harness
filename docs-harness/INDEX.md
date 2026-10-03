@@ -32,4 +32,4 @@ Each domain folder has a `README.md` defining scope, agent role, and dated-doc o
 - Skills: 7
 - Layers: layer-1 agents (1 instruction active: `gemini-3.8-flash-high`), layer-2 hooks (1 hook: `Jev`)
 - Output convention: dated analysis documents per domain, in Vietnamese
-- Last improvement: 2026-10-03 (knowledge base docs/: 4 domain folders mirror, cross-link 2 chiều)
+- Last improvement: 2026-10-03 (Jev select-skill script: chọn skill theo request, registry từ disk; transport UTF-8 fix)

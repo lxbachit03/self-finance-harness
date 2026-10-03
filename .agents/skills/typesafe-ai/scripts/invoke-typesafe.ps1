@@ -39,7 +39,7 @@ end {
   if ([string]::IsNullOrWhiteSpace($raw)) {
     if ([string]::IsNullOrWhiteSpace($RequestFile)) { throw 'No request. Pass -RequestFile or pipe JSON.' }
     if (-not (Test-Path $RequestFile)) { throw "Request file not found: $RequestFile" }
-    $raw = Get-Content $RequestFile -Raw
+    $raw = Get-Content $RequestFile -Raw -Encoding UTF8
   }
   if ([string]::IsNullOrWhiteSpace($raw)) { throw 'Request body is empty.' }
   try { $body = $raw | ConvertFrom-Json } catch { throw "Request body is not valid JSON: $($_.Exception.Message)" }
@@ -59,8 +59,8 @@ end {
   while ($true) {
     $attempt++
     try {
-      $response = Invoke-RestMethod -Uri $uri -Method Post -ContentType 'application/json' `
-        -Headers @{ Authorization = "Bearer $apiKey" } -Body $payload -TimeoutSec 120
+      $response = Invoke-RestMethod -Uri $uri -Method Post -ContentType 'application/json; charset=utf-8' `
+        -Headers @{ Authorization = "Bearer $apiKey" } -Body ([System.Text.Encoding]::UTF8.GetBytes($payload)) -TimeoutSec 120
       $out = $response | ConvertTo-Json -Depth 64
       if ($OutputFile) { [System.IO.File]::WriteAllText($OutputFile, $out) } else { $out }
       return
