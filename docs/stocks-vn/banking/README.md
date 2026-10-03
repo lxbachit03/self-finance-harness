@@ -9,7 +9,6 @@ Sector folder cho nhóm ngành ngân hàng trong stocks-vn: phân tích và mind
 | Folder | Nội dung |
 |--------|----------|
 | `banks/` | 1 folder mỗi ngân hàng (tên ticker): README hub + `analysis/` per-bank |
-| `analysis/` | Sector-wide methodology evergreen: cách phân tích ngân hàng nói chung (metrics, đọc BCTC, valuation) — per-bank analysis nằm trong từng bank folder |
 | `mindsets/` | Mindsets khi đầu tư nhóm ngành ngân hàng |
 
 Dated analysis (phân tích sector định kỳ, state) thuộc control plane: `../../../docs-harness/stocks-vn/`.

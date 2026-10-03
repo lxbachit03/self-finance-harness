@@ -8,6 +8,8 @@ Template scaffold bank folder mới trong `banks/`, lấy pattern từ MBB. Dùn
 
 Khi structure một bank folder thay đổi (thêm/bớt subfolder, đổi scope, đổi quy ước) — file template này luôn phải được cập nhật cùng lúc để skeleton khớp pattern hiện hành. Rule này cũng nằm ở `README.md` (bắt buộc sync 2 nơi).
 
+**Path integrity** — không bao giờ ghi path không tồn tại trong skeleton (kể cả relative `../`): verify tồn tại trên disk; khi xóa/đổi tên folder, cập nhật mọi reference cùng lúc (quy ước #5 của docs/INDEX.md).
+
 ## Các bước scaffold
 
 1. Copy 3 skeleton dưới đây, thay `<TICKER>`, `<TÊN ĐẦY ĐỦ BANK>`, `<MÔ TẢ NGẮN>`.
@@ -55,7 +57,7 @@ Dated analysis <TICKER> (phân tích theo ngày, state) thuộc control plane mi
 
 Back-link: [INDEX.md](../../../../../INDEX.md)
 
-Kiến thức evergreen phân tích riêng cho <TICKER>: <MÔ TẢ NGẮN - VD: business model, unit economics, financial profile, thesis evolution>. Không phải sector-wide methodology — phần đó thuộc `../../analysis/`.
+Kiến thức evergreen phân tích riêng cho <TICKER>: <MÔ TẢ NGẮN - VD: business model, unit economics, financial profile, thesis evolution>. Kiến thức chung về sector methodology thuộc knowledge docs ở domain — `../../../../README.md` Topics.
 
 Dated analysis <TICKER> (theo ngày, state) thuộc control plane mirror: `docs-harness/stocks-vn/banking/banks/<TICKER>/analysis/` — tạo khi work bắt đầu.
 

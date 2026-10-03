@@ -2,7 +2,7 @@
 
 Back-link: [INDEX.md](../../../../../INDEX.md)
 
-Kiến thức evergreen phân tích riêng cho MBB: business model, unit economics, financial profile, thesis evolution. Không phải sector-wide methodology — phần đó thuộc `../../analysis/`.
+Kiến thức evergreen phân tích riêng cho MBB: business model, unit economics, financial profile, thesis evolution. Kiến thức chung về sector methodology (NIM, NPL, CASA, valuation...) thuộc knowledge docs ở domain — `../../../../README.md` Topics.
 
 Dated analysis MBB (theo ngày, state) thuộc control plane mirror: `docs-harness/stocks-vn/banking/banks/MBB/analysis/` — tạo khi work bắt đầu.
 
