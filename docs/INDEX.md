@@ -20,5 +20,5 @@ Top-Down entry point cho kiến thức nền. Cây này chứa tài liệu everg
 
 ## Quick state
 
-- Knowledge domains: 4 — chưa có knowledge doc nào (chỉ README)
-- Last improvement: 2026-10-03 (khởi tạo knowledge base, mirror 4 domain docs-harness)
+- Knowledge domains: 4 — chưa có knowledge doc nào (chỉ README); mỗi domain có `mindsets/` (chưa có mindset nào)
+- Last improvement: 2026-10-03 (template-sync rule: structure bank đổi → TEMPLATE.md sync, Jev: readme_and_template 0.98)
