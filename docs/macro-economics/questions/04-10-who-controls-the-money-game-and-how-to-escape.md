@@ -40,5 +40,5 @@ Không có một "hội kín phản diện" bí mật, mà đó là **Cấu trú
 ## 4. Tài liệu & Artifacts liên quan
 - [`fiat-currency-and-cantillon-effect.md`](../level-1-global-monetary/fiat-currency-and-cantillon-effect.md) — Level 1: Bản chất tiền pháp định sinh ra từ nợ, hiệu ứng Cantillon và thuế lạm phát.
 - [`consumerism-and-debt-trap.md`](../level-2-trade-commodities/consumerism-and-debt-trap.md) — Level 2: Cỗ máy tiếp thị tiêu dùng, bẫy nợ tín dụng, lifestyle creep và vòng quay Rat Race.
-- [`wage-earner-wealth-accumulation-and-escape.md`](../level-3-vietnam-transmission/wage-earner-wealth-accumulation-and-escape.md) — Level 3: Lộ trình tích lũy tài sản & thoát bẫy tiền tệ cho người làm công ăn lương VN.
+- [`04-10-wage-earner-wealth-accumulation-and-escape.md`](../vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md) — Personal: Lộ trình tích lũy tài sản & thoát bẫy tiền tệ cho người làm công ăn lương VN.
 - [`stocks-vn/banking/mindsets/banking-is-leverage-business.md`](../../stocks-vn/banking/mindsets/banking-is-leverage-business.md) — Hiểu cách ngân hàng kinh doanh đòn bẩy tiền tệ.

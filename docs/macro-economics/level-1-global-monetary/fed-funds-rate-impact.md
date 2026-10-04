@@ -1,6 +1,6 @@
 # FED Funds Rate Impact — Cơ chế Tác động của Lãi suất FED đến Kinh tế Toàn cầu & Việt Nam
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-1 README](README.md)
+Back-link: [INDEX.md](../../INDEX.md) · [level-1 README](README.md)
 
 Tài liệu kiến thức nền tảng phân tích cơ chế điều hành lãi suất của Cục Dự trữ Liên bang Mỹ (FED), tác động đến lạm phát, giá cả hàng hóa, dòng vốn quốc tế và sự lan tỏa đến nền kinh tế vĩ mô Việt Nam.
 
@@ -102,7 +102,8 @@ Chính sách Lãi suất FED  ────┤
 
 ---
 
-## 6. Liên hệ Truyền dẫn đến Việt Nam (Vietnam Transmission Linkage)
+## 6. Liên hệ Truyền dẫn đến Việt Nam & Tôi (Transmission Linkage)
 
-Theo quy tắc truyền dẫn vĩ mô, cơ chế tác động của thanh khoản USD và chính sách FED lên tỷ giá và dòng vốn Việt Nam được nghiên cứu chi tiết tại:
-* [Dòng vốn Thanh khoản Toàn cầu & Lan tỏa đến Việt Nam](../level-3-vietnam-transmission/global-liquidity-and-vietnam-capital-flows.md) — Phân tích chi tiết kênh tỷ giá USD/VND, phản ứng chính sách SBV và dòng vốn khối ngoại (FII).
+Theo quy tắc cấu trúc cây tác động (Thế giới $\rightarrow$ Việt Nam $\rightarrow$ Tôi):
+* **Cấp độ Việt Nam**: [Thanh khoản Toàn cầu & Dòng vốn FII Việt Nam](../vietnam/04-10-global-liquidity-and-vietnam-capital-flows.md) — Phân tích chi tiết kênh tỷ giá USD/VND, phản ứng chính sách SBV và dòng vốn khối ngoại (FII).
+* **Cấp độ Tôi (Người lao động)**: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](../vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md) — Phân tích tác động trực tiếp từ chu kỳ lãi suất FED đến lãi suất vay mua nhà, cơ hội việc làm và chiến lược bảo vệ sức mua tiền lương.

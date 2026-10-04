@@ -1,6 +1,6 @@
 # BOJ, Yen Carry Trade & ECB — Các Trục Tiền tệ Toàn cầu ngoài FED
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-1 README](README.md) · [macro-economics README](../README.md)
+Back-link: [INDEX.md](../../INDEX.md) · [level-1 README](README.md) · [macro-economics README](../README.md)
 
 Tài liệu phân tích chính sách tiền tệ của Ngân hàng Trung ương Nhật Bản (BOJ), cơ chế bùng nổ và đảo chiều của dòng vốn "Yen Carry Trade", cùng chính sách tiền tệ của Ngân hàng Trung ương Châu Âu (ECB).
 
@@ -39,10 +39,10 @@ Khi BOJ Tăng Lãi Suất ──> Bán tài sản thu hồi USD ──> Mua lạ
 
 ---
 
-## 3. Liên hệ Truyền dẫn đến Việt Nam (Vietnam Transmission Linkage)
+## 3. Liên hệ Truyền dẫn đến Việt Nam & Tôi (Transmission Linkage)
 
-Theo quy tắc truyền dẫn đa tầng vĩ mô của harness, các biến động tiền tệ từ BOJ và ECB tác động trực tiếp đến dòng vốn và kinh tế Việt Nam thông qua tài liệu:
-
-* **Tài liệu truyền dẫn Level 3**: [Dòng vốn Thanh khoản Toàn cầu & Lan tỏa đến Việt Nam](../level-3-vietnam-transmission/global-liquidity-and-vietnam-capital-flows.md)
+Theo quy tắc cấu trúc cây tác động (Thế giới $\rightarrow$ Việt Nam $\rightarrow$ Tôi):
+* **Cấp độ Việt Nam**: [Thanh khoản Toàn cầu & Dòng vốn FII Việt Nam](../vietnam/04-10-global-liquidity-and-vietnam-capital-flows.md)
   * *Tác động từ BOJ*: Hiện tượng đảo chiều Yen Carry Trade gián tiếp làm sụt giảm thanh khoản của các quỹ đầu tư ngoại đang rót vốn vào thị trường chứng khoán Việt Nam (FII).
   * *Tác động từ ECB*: Biến động sức mua và tỷ giá EUR/VND tác động trực tiếp đến kim ngạch xuất khẩu dệt may, da giày, thủy sản sang thị trường EU.
+* **Cấp độ Tôi (Người lao động)**: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](../vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md) — Tận dụng các đợt thị trường tài sản chiết khấu khi khối ngoại bán ròng để tích lũy cổ phiếu doanh nghiệp hàng đầu với giá rẻ.

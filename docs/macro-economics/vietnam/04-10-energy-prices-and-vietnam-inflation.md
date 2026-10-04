@@ -1,6 +1,6 @@
 # Energy Prices & Vietnam Inflation — Tác động Giá Năng lượng & An ninh Lương thực đến Lạm phát VN
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-3 README](README.md) · [macro-economics README](../README.md)
+Back-link: [INDEX.md](../../INDEX.md) · [vietnam README](README.md) · [macro-economics README](../README.md)
 
 Tài liệu phân tích cơ chế truyền dẫn từ biến động giá dầu thô thế giới (OPEC+), giá khí tự nhiên và giá lương thực toàn cầu đến rổ chỉ số giá tiêu dùng (CPI), chi phí sản xuất và chính sách điều hành giá của Việt Nam.
 
@@ -39,3 +39,12 @@ Cơ chế truyền dẫn này bắt nguồn từ chu kỳ thị trường năng 
 
 1. **Đầu tư nhóm dầu khí thượng nguồn (Upstream / Oil Services)**: Doanh nghiệp thăm dò, khai thác và dịch vụ kỹ thuật dầu khí (PVS, PVD) hưởng lợi lớn và có độ trễ hợp đồng dài hạn khi giá dầu duy trì trên 75–80 USD/thùng.
 2. **Cảnh giác với biên lợi nhuận của doanh nghiệp tiêu thụ nhiều năng lượng**: Xi măng, phân bón, luyện kim, vận tải taxi/xe khách sẽ bị co hẹp biên lợi nhuận nghiêm trọng khi giá xăng dầu/điện tăng nhanh hơn khả năng tăng giá bán đầu ra.
+
+---
+
+## 4. Lan tỏa đến Tôi / Người Lao Động (Impact on Personal)
+
+Biến động giá năng lượng và lương thực là kênh truyền dẫn tấn công trực tiếp và nhanh nhất vào túi tiền người đi làm:
+* Giá xăng dầu và tiền điện tăng làm chi phí sinh hoạt thiết yếu (xăng xe, hóa đơn điện máy lạnh mùa hè, tiền ăn uống ngoài hàng quán) tăng ngay lập tức.
+* Lạm phát thực tế đối với người làm công ăn lương thường cao hơn nhiều so với CPI công bố, làm giảm sức mua thực của tiền lương.
+* Tham khảo chiến lược phòng vệ lạm phát và tích lũy tài sản thực tại: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).

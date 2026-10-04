@@ -10,7 +10,7 @@ Top-Down entry point cho kiến thức nền. Cây này chứa tài liệu everg
 | stocks-vn | `docs/stocks-vn/` | Phân tích cơ bản/kỹ thuật, quản trị danh mục |
 | crypto | `docs/crypto/` | Market cycles, on-chain, quản trị rủi ro vị thế |
 | forex | `docs/forex/` | Macro, hướng USD, tỷ giá USD/VND |
-| macro-economics | `docs/macro-economics/` | Vĩ mô toàn cầu (Level 1 tiền tệ, Level 2 hàng hóa, Level 3 truyền dẫn VN) |
+| macro-economics | `docs/macro-economics/` | Vĩ mô toàn cầu & VN theo cấu trúc cây (Thế giới -> `vietnam/` -> `vietnam/personal/`) |
 
 ## Quy ước cho mọi .md trong docs/
 
@@ -23,5 +23,5 @@ Top-Down entry point cho kiến thức nền. Cây này chứa tài liệu everg
 
 ## Quick state
 
-- Knowledge domains: 5 — mỗi domain có `questions/` (`{DD}-{MM}-<slug>.md`); macro-economics có 3 levels & thư mục `knowledge/` chuẩn format `{DD}-{MM}-*.md` và 5 tầng liên hệ thực tế; stocks-vn có knowledge docs, 3 banking mindsets và câu hỏi audit 04/10; các domain khác scaffolded
-- Last improvement: 2026-10-04 (chuẩn hóa format {DD}-{MM}-*.md cho các tài liệu lý thuyết trong macro-economics/knowledge)
+- Knowledge domains: 5 — mỗi domain có `questions/` (`{DD}-{MM}-<slug>.md`); macro-economics cấu trúc cây Thế giới -> Việt Nam (`vietnam/`) -> Tôi (`vietnam/personal/`), thư mục `knowledge/` chuẩn format `{DD}-{MM}-*.md` và 5 tầng liên hệ thực tế; stocks-vn có knowledge docs, 3 banking mindsets và câu hỏi audit 04/10; các domain khác scaffolded
+- Last improvement: 2026-10-04 (chuẩn hóa cấu trúc cây vĩ mô Thế giới -> Việt Nam -> Tôi trong docs/macro-economics)

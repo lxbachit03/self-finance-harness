@@ -1,6 +1,6 @@
 # Fiat Currency & Cantillon Effect — Tiền Pháp định, Hiệu ứng Cantillon & Thuế Lạm phát
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-1 README](README.md) · [macro-economics README](../README.md)
+Back-link: [INDEX.md](../../INDEX.md) · [level-1 README](README.md) · [macro-economics README](../README.md)
 
 Tài liệu phân tích bản chất cơ chế vận hành của hệ thống tiền pháp định (Fiat Money System), tiền tệ sinh ra từ nợ, hiệu ứng Cantillon và cách thức lạm phát hoạt động như một loại "thuế vô hình" bào mòn sức lao động của người dân.
 
@@ -59,10 +59,11 @@ Tài liệu phân tích bản chất cơ chế vận hành của hệ thống ti
 
 ---
 
-## 4. Liên hệ Truyền dẫn đến Việt Nam (Vietnam Transmission Linkage)
+## 4. Liên hệ Truyền dẫn đến Việt Nam & Tôi (Transmission Linkage)
 
-Theo quy tắc truyền dẫn vĩ mô của harness, sự vận hành của hệ thống tiền pháp định và hiệu ứng Cantillon là nguồn gốc tạo nên khoảng cách giàu nghèo và bài toán tích lũy tài sản của người dân Việt Nam:
+Theo quy tắc cấu trúc cây tác động (Thế giới $\rightarrow$ Việt Nam $\rightarrow$ Tôi hoặc Thế giới $\rightarrow$ Tôi trực tiếp):
 
-* **Tài liệu truyền dẫn Level 3**: [Lộ trình Tích lũy Tài sản & Thoát khỏi Bẫy Tiền tệ cho Người Lao động VN](../level-3-vietnam-transmission/wage-earner-wealth-accumulation-and-escape.md)
+* **Tác động trực tiếp đến Tôi (Người lao động)**: [Tích lũy Tài sản & Thoát khỏi Bẫy Tiền tệ cho Người Lao động VN](../vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md)
   * *Thực tế Việt Nam*: Tốc độ tăng cung tiền M2 trung bình 12%–14%/năm khiến tốc độ tăng giá nhà đất luôn bỏ xa tiền lương công chức và nhân viên văn phòng.
   * *Lối thoát duy nhất*: Chuyển đổi từ vị thế người bán thời gian lấy tiền giấy sang người sở hữu tài sản sinh lời (cổ phần doanh nghiệp và bất động sản).
+* **Cấp độ Việt Nam**: [Thanh khoản Toàn cầu & Dòng vốn FII Việt Nam](../vietnam/04-10-global-liquidity-and-vietnam-capital-flows.md) — Cơ chế điều tiết thanh khoản và cung tiền của SBV đối ứng với chính sách tiền tệ toàn cầu.

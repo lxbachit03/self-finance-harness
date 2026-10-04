@@ -1,6 +1,6 @@
 # Energy Commodities & Food Security — Thị trường Năng lượng, Lương thực & Rủi ro Khí hậu
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-2 README](README.md) · [macro-economics README](../README.md)
+Back-link: [INDEX.md](../../INDEX.md) · [level-2 README](README.md) · [macro-economics README](../README.md)
 
 Tài liệu phân tích thị trường dầu thô, khí đốt tự nhiên, chính sách liên minh OPEC+, chu kỳ giá kim loại cơ bản và tác động của biến đổi khí hậu đến an ninh lương thực toàn cầu.
 
@@ -31,10 +31,11 @@ Tài liệu phân tích thị trường dầu thô, khí đốt tự nhiên, ch�
 
 ---
 
-## 4. Liên hệ Truyền dẫn đến Việt Nam (Vietnam Transmission Linkage)
+## 4. Liên hệ Truyền dẫn đến Việt Nam & Tôi (Transmission Linkage)
 
-Theo quy tắc truyền dẫn vĩ mô của harness, biến động giá hàng hóa và khí hậu tác động đến Việt Nam qua tài liệu:
+Theo quy tắc cấu trúc cây tác động (Thế giới $\rightarrow$ Việt Nam $\rightarrow$ Tôi):
 
-* **Tài liệu truyền dẫn Level 3**: [Tác động của Giá Năng lượng & An ninh Lương thực đến Lạm phát Việt Nam](../level-3-vietnam-transmission/energy-prices-and-vietnam-inflation.md)
+* **Cấp độ Việt Nam**: [Tác động của Giá Năng lượng & An ninh Lương thực đến Lạm phát Việt Nam](../vietnam/04-10-energy-prices-and-vietnam-inflation.md)
   * *Rổ CPI*: Giá xăng dầu chiếm ~3.6% rổ CPI trực tiếp và gián tiếp tác động lên nhóm giao thông, dịch vụ ăn uống.
   * *Nông nghiệp & Xuất khẩu*: Việt Nam vừa là nước chịu tác động giá phân bón/xăng dầu nhập khẩu, vừa là quốc gia xuất khẩu gạo và nông sản hàng đầu hưởng lợi từ giá lương thực neo cao.
+* **Cấp độ Tôi (Người lao động)**: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](../vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md) — Chi phí xăng xe, tiền điện và tiền chợ hàng ngày tăng làm xói mòn tiền lương danh nghĩa; cần chiến lược phân bổ dòng tiền nghiêm ngặt.

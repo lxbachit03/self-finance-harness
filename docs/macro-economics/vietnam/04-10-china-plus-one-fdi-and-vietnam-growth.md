@@ -1,6 +1,6 @@
 # China+1, FDI & Vietnam Growth — Làn sóng Dịch chuyển Chuỗi Cung ứng & Động lực Nội tại
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-3 README](README.md) · [macro-economics README](../README.md)
+Back-link: [INDEX.md](../../INDEX.md) · [vietnam README](README.md) · [macro-economics README](../README.md)
 
 Tài liệu phân tích chiến lược dịch chuyển chuỗi cung ứng "China + 1", cơ hội thu hút vốn đầu tư trực tiếp nước ngoài (FDI), thách thức từ Thuế tối thiểu toàn cầu (GMT), cùng các động lực vĩ mô nội tại của Việt Nam (Đầu tư công, An ninh năng lượng).
 
@@ -46,3 +46,12 @@ Cơ chế này bắt nguồn từ căng thẳng thương mại Mỹ - Trung và 
 1. **Nhóm Bất động sản Khu công nghiệp (Industrial Real Estate)**: KBC, IDC, VGC, BCM hưởng lợi trực tiếp từ dòng vốn FDI thế hệ mới và giá thuê đất công nghiệp duy trì xu hướng tăng.
 2. **Nhóm Đầu tư công & Vật liệu xây dựng**: VCG, HHV, C4G, HPG hưởng lợi từ tiến độ giải ngân vốn ngân sách nhà nước.
 3. **Nhóm Hạ tầng Điện & Năng lượng tái tạo**: PC1, TV2, REE, POW hưởng lợi từ việc triển khai các dự án truyền tải và nguồn điện theo Quy hoạch điện VIII.
+
+---
+
+## 4. Lan tỏa đến Tôi / Người Lao Động (Impact on Personal)
+
+Dòng vốn FDI và đầu tư công mở ra cả cơ hội lẫn sự phân hóa mạnh mẽ cho người làm công ăn lương:
+* **Cơ hội nâng cao thu nhập**: Xuất hiện nhiều việc làm chất lượng cao trong ngành bán dẫn, điện tử, IT, logistics nếu người lao động kịp thời nâng cấp kỹ năng nghề nghiệp và ngoại ngữ.
+* **Thách thức chi phí sinh hoạt & giá nhà**: Dòng vốn FDI đổ về kéo theo giá đất, giá nhà trọ và chi phí dịch vụ xung quanh các thủ phủ công nghiệp (Bắc Ninh, Hải Phòng, Bình Dương, Đồng Nai) tăng vọt, gây áp lực an cư cho người lao động nhập cư.
+* **Hành động chuyển đổi**: Tích lũy cổ phiếu các doanh nghiệp KCN và hạ tầng hàng đầu để cùng chia sẻ quả ngọt tăng trưởng quốc gia. Chi tiết tại: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).

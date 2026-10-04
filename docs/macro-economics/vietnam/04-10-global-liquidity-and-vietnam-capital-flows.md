@@ -1,6 +1,6 @@
 # Global Liquidity & Vietnam Capital Flows — Thanh khoản Toàn cầu, Tỷ giá & Dòng vốn FII
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-3 README](README.md) · [macro-economics README](../README.md)
+Back-link: [INDEX.md](../../INDEX.md) · [vietnam README](README.md) · [macro-economics README](../README.md)
 
 Tài liệu phân tích cơ chế truyền dẫn từ chính sách tiền tệ của các NHTW lớn (FED, BOJ, ECB) đến thanh khoản hệ thống ngân hàng Việt Nam, tỷ giá USD/VND, hành động điều hành của SBV và dòng vốn khối ngoại (FII) trên thị trường chứng khoán (VN-Index).
 
@@ -37,3 +37,10 @@ Cơ chế truyền dẫn này bắt nguồn từ các quyết định lãi suấ
 
 1. **Không bao giờ "đánh cược" ngược chiều thanh khoản SBV**: Khi SBV bắt đầu chu kỳ hút ròng tín phiếu quy mô lớn (thanh khoản liên ngân hàng bị rút), thị trường chứng khoán thường bước vào nhịp điều chỉnh ngắn-trung hạn.
 2. **Theo dõi tỷ lệ sở hữu nước ngoài (Foreign Room)**: Lực bán ròng của khối ngoại tập trung mạnh vào các cổ phiếu hết room hoặc tỷ trọng lớn trong chỉ số (VNM, MSN, HPG, VHM). Khi khối ngoại ngừng bán ròng, đó thường là tín hiệu tạo đáy của các cổ phiếu trụ.
+
+---
+
+## 4. Lan tỏa đến Tôi / Người Lao Động (Impact on Personal)
+
+* Thanh khoản hệ thống bị thắt chặt sẽ đẩy lãi suất vay mua nhà/mua xe của người đi làm tăng cao.
+* Tham khảo hướng dẫn quản trị tài chính tại: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).

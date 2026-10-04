@@ -1,6 +1,6 @@
 # Wage Earner Wealth Accumulation — Lộ trình Tích lũy Tài sản & Thoát khỏi Bẫy Tiền tệ cho Người Lao động VN
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-3 README](README.md) · [macro-economics README](../README.md)
+Back-link: [INDEX.md](../../../INDEX.md) · [personal README](README.md) · [vietnam README](../README.md)
 
 Tài liệu hướng dẫn chiến lược chuyển đổi vị thế tài chính dành cho người làm công ăn lương tại Việt Nam: cách thức nhận diện bẫy tiền tệ vĩ mô, giải phóng bản thân khỏi vòng xoáy "The Rat Race", và xây dựng khối tài sản bền vững từ hai bàn tay trắng.
 
@@ -9,12 +9,18 @@ Tài liệu hướng dẫn chiến lược chuyển đổi vị thế tài chín
 ## 1. Nguồn gốc Tác động Toàn cầu (Global Root Causes)
 
 Khó khăn trong việc tích lũy tài sản của người lao động không đơn thuần là câu chuyện "chăm chỉ hay lười biếng", mà là kết quả trực tiếp từ hai lực đẩy vĩ mô toàn cầu:
-* **Tài liệu nguồn Level 1**: [Tiền Pháp định, Hiệu ứng Cantillon & Thuế Lạm phát](../level-1-global-monetary/fiat-currency-and-cantillon-effect.md) — Giải thích vì sao người nhận lương sau cùng luôn bị tước đoạt sức mua bởi cung tiền tăng nhanh.
-* **Tài liệu nguồn Level 2**: [Cỗ máy Tiếp thị Tiêu dùng, Bẫy Nợ & Thao túng Tâm lý](../level-2-trade-commodities/consumerism-and-debt-trap.md) — Giải thích cơ chế giăng bẫy nợ và kích thích tiêu dùng phô trương.
+* **Tài liệu nguồn Level 1**: [Tiền Pháp định, Hiệu ứng Cantillon & Thuế Lạm phát](../../level-1-global-monetary/fiat-currency-and-cantillon-effect.md) — Giải thích vì sao người nhận lương sau cùng luôn bị tước đoạt sức mua bởi cung tiền tăng nhanh.
+* **Tài liệu nguồn Level 2**: [Cỗ máy Tiếp thị Tiêu dùng, Bẫy Nợ & Thao túng Tâm lý](../../level-2-trade-commodities/consumerism-and-debt-trap.md) — Giải thích cơ chế giăng bẫy nợ và kích thích tiêu dùng phô trương.
 
 ---
 
 ## 2. Thực trạng Cấu trúc Vĩ mô tại Việt Nam
+
+Từ bức tranh toàn cầu truyền dẫn qua cấp độ vĩ mô Việt Nam:
+* [Thanh khoản Toàn cầu & Dòng vốn FII Việt Nam](../04-10-global-liquidity-and-vietnam-capital-flows.md): Khi lãi suất biến động, chi phí vay mua nhà/mua xe của người lao động lập tức chịu áp lực.
+* [Giá Năng lượng & Lạm phát Việt Nam](../04-10-energy-prices-and-vietnam-inflation.md): Chi phí sinh hoạt thiết yếu (xăng, điện, thực phẩm) tăng cao bào mòn tiền lương danh nghĩa.
+* [Liên kết Thương mại VN - TQ](../04-10-vietnam-china-trade-and-currency-linkage.md) & [Logistics XNK](../04-10-supply-chain-and-logistics-impact-on-vietnam.md): Doanh nghiệp nội địa chịu áp lực cạnh tranh giá rẻ và chi phí vận tải, ảnh hưởng trực tiếp đến thưởng và cơ hội việc làm.
+* [Làn sóng Dịch chuyển FDI China+1](../04-10-china-plus-one-fdi-and-vietnam-growth.md): Cơ hội nâng cao thu nhập nhưng kéo theo chi phí thuê nhà và giá đất tăng vọt.
 
 Tại Việt Nam, các con số thống kê qua nhiều thập kỷ chỉ ra một thực tế nghiệt ngã:
 1. **Tốc độ tăng cung tiền (M2)**: Trung bình duy trì từ **12% đến 14%/năm**.

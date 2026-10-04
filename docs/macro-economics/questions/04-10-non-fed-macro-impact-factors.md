@@ -55,4 +55,4 @@ Back-link: [INDEX.md](../../INDEX.md) · [questions README](README.md)
 ## 4. Tài liệu & Artifacts liên quan
 - [`fed-funds-rate-impact.md`](../level-1-global-monetary/fed-funds-rate-impact.md) — Cơ chế điều hành của FED và sự đối chiếu với các NHTW khác.
 - [`level-2-trade-commodities/README.md`](../level-2-trade-commodities/README.md) — Kiến thức thương mại, hàng hóa và địa chính trị.
-- [`level-3-vietnam-transmission/README.md`](../level-3-vietnam-transmission/README.md) — Cơ chế lan tỏa vĩ mô vào kinh tế Việt Nam.
+- [`vietnam/README.md`](../vietnam/README.md) — Cơ chế lan tỏa vĩ mô vào kinh tế Việt Nam và liên hệ cá nhân.

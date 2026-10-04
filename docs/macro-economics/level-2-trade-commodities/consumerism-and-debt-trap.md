@@ -1,6 +1,6 @@
 # Consumerism & Debt Trap — Cỗ máy Tiếp thị Tiêu dùng, Bẫy Nợ & Thao túng Tâm lý Người Lao động
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-2 README](README.md) · [macro-economics README](../README.md)
+Back-link: [INDEX.md](../../INDEX.md) · [level-2 README](README.md) · [macro-economics README](../README.md)
 
 Tài liệu phân tích cách thức các tập đoàn thương mại, công nghệ truyền thông và ngành tài chính tiêu dùng vận hành "Cỗ máy Tiếp thị Tiêu dùng" (Consumerism Machine), khai thác điểm yếu tâm lý con người để giăng bẫy nợ và giữ người lao động trong vòng xoáy "The Rat Race".
 
@@ -46,10 +46,11 @@ Tập đoàn / Thuật toán MXH ──> Kích hoạt Dopamine & Nỗi sợ (FOM
 
 ---
 
-## 3. Liên hệ Truyền dẫn đến Việt Nam (Vietnam Transmission Linkage)
+## 3. Liên hệ Truyền dẫn đến Việt Nam & Tôi (Transmission Linkage)
 
-Theo quy tắc truyền dẫn vĩ mô của harness, cỗ máy tiêu dùng và bẫy nợ đang lan rộng với tốc độ chóng mặt tại Việt Nam thông qua tài liệu:
+Theo quy tắc cấu trúc cây tác động (Thế giới $\rightarrow$ Việt Nam $\rightarrow$ Tôi hoặc Thế giới $\rightarrow$ Tôi trực tiếp):
 
-* **Tài liệu truyền dẫn Level 3**: [Lộ trình Tích lũy Tài sản & Thoát khỏi Bẫy Tiền tệ cho Người Lao động VN](../level-3-vietnam-transmission/wage-earner-wealth-accumulation-and-escape.md)
+* **Tác động trực tiếp đến Tôi (Người lao động)**: [Tích lũy Tài sản & Thoát khỏi Bẫy Tiền tệ cho Người Lao động VN](../vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md)
   * *Thực trạng tại VN*: Sự bùng nổ của tín dụng tiêu dùng, thẻ tín dụng và sàn TMĐT đang biến một bộ phận lớn giới trẻ văn phòng thành "người giàu giả tạo" — có mức chi tiêu hào nhoáng nhưng giá trị tài sản ròng (*Net Worth*) bằng 0 hoặc âm.
   * *Lối thoát*: Thiết lập kỷ luật tài chính, triệt tiêu nợ tiêu dùng và nâng tỷ lệ tiết kiệm lên mức tối đa để mua quyền tự do.
+* **Cấp độ Việt Nam**: [Liên kết Thương mại & Tỷ giá VN - TQ](../vietnam/04-10-vietnam-china-trade-and-currency-linkage.md) — Dòng thác hàng tiêu dùng giá rẻ xuyên biên giới kích thích tâm lý mua sắm bốc đồng.

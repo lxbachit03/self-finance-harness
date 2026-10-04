@@ -1,6 +1,6 @@
 # Geopolitics & Maritime Chokepoints — Địa chính trị & Các Điểm nghẽn Hàng hải Toàn cầu
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-2 README](README.md) · [macro-economics README](../README.md)
+Back-link: [INDEX.md](../../INDEX.md) · [level-2 README](README.md) · [macro-economics README](../README.md)
 
 Tài liệu phân tích các điểm nóng địa chính trị, chiến tranh thương mại, sự phân mảnh kinh tế toàn cầu và tác động của các nút thắt hàng hải đối với chuỗi cung ứng và cước vận tải biển quốc tế.
 
@@ -29,10 +29,11 @@ Xung đột / Điểm nghẽn Hàng hải
 
 ---
 
-## 3. Liên hệ Truyền dẫn đến Việt Nam (Vietnam Transmission Linkage)
+## 3. Liên hệ Truyền dẫn đến Việt Nam & Tôi (Transmission Linkage)
 
-Theo quy tắc truyền dẫn vĩ mô của harness, các xung đột địa chính trị và điểm nghẽn logistics lan tỏa đến Việt Nam qua tài liệu:
+Theo quy tắc cấu trúc cây tác động (Thế giới $\rightarrow$ Việt Nam $\rightarrow$ Tôi):
 
-* **Tài liệu truyền dẫn Level 3**: [Tác động của Logistics & Chuỗi Cung ứng Toàn cầu đến Xuất Nhập Khẩu Việt Nam](../level-3-vietnam-transmission/supply-chain-and-logistics-impact-on-vietnam.md)
+* **Cấp độ Việt Nam**: [Tác động của Logistics & Chuỗi Cung ứng Toàn cầu đến Xuất Nhập Khẩu Việt Nam](../vietnam/04-10-supply-chain-and-logistics-impact-on-vietnam.md)
   * *Tác động cước tàu*: Doanh nghiệp xuất khẩu sang Mỹ và EU chịu chi phí cước container tăng đột biến, làm xói mòn biên lợi nhuận ròng.
   * *Rủi ro xuất xứ hàng hóa*: Nguy cơ Mỹ và EU siết chặt kiểm tra nguồn gốc xuất xứ hàng hóa (*rules of origin*) nhằm ngăn chặn hàng hóa Trung Quốc "mượn đường" gắn mác Việt Nam để né thuế.
+* **Cấp độ Tôi (Người lao động)**: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](../vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md) — Gián đoạn sản xuất dẫn tới giảm giờ làm, cắt giảm việc làm tại các ngành may mặc, đồ gỗ, điện tử; cần quỹ dự phòng khẩn cấp 3–6 tháng chi phí.

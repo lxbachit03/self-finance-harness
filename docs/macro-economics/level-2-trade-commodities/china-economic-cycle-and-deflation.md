@@ -1,6 +1,6 @@
 # China Economic Cycle & Deflation — Chu kỳ Kinh tế Trung Quốc & Nguy cơ Giảm phát
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-2 README](README.md) · [macro-economics README](../README.md)
+Back-link: [INDEX.md](../../INDEX.md) · [level-2 README](README.md) · [macro-economics README](../README.md)
 
 Tài liệu phân tích mô hình tăng trưởng kinh tế Trung Quốc, khủng hoảng thị trường bất động sản, hiện tượng dư thừa công suất, áp lực "xuất khẩu giảm phát" và chính sách tiền tệ của Ngân hàng Nhân dân Trung Quốc (PBOC).
 
@@ -33,11 +33,12 @@ Trung Quốc là nền kinh tế lớn thứ hai thế giới nhưng giữ vai t
 
 ---
 
-## 3. Liên hệ Truyền dẫn đến Việt Nam (Vietnam Transmission Linkage)
+## 3. Liên hệ Truyền dẫn đến Việt Nam & Tôi (Transmission Linkage)
 
-Theo quy tắc truyền dẫn vĩ mô của harness, biến động kinh tế và chính sách từ Trung Quốc tác động trực tiếp và tức thì đến Việt Nam:
+Theo quy tắc cấu trúc cây tác động (Thế giới $\rightarrow$ Việt Nam $\rightarrow$ Tôi):
 
-* **Tài liệu truyền dẫn Level 3**: [Mối Liên kết Thương mại, Chuỗi Cung ứng & Tỷ giá Việt Nam - Trung Quốc](../level-3-vietnam-transmission/vietnam-china-trade-and-currency-linkage.md)
+* **Cấp độ Việt Nam**: [Mối Liên kết Thương mại, Chuỗi Cung ứng & Tỷ giá Việt Nam - Trung Quốc](../vietnam/04-10-vietnam-china-trade-and-currency-linkage.md)
   * *Kênh nhập khẩu nguyên liệu*: VN phụ thuộc hơn 35% kim ngạch nhập khẩu vào Trung Quốc để làm đầu vào cho dệt may, da giày, linh kiện.
   * *Kênh cạnh tranh giá rẻ*: Làn sóng thép và hàng tiêu dùng giá rẻ từ TQ tràn sang đe dọa biên lợi nhuận của doanh nghiệp sản xuất nội địa.
   * *Kênh tỷ giá*: Biến động CNY/VND ảnh hưởng trực tiếp đến cán cân thương mại hai chiều.
+* **Cấp độ Tôi (Người lao động)**: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](../vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md) — Nguy cơ giảm thưởng, cắt giảm việc làm tại các nhà máy sản xuất nội địa chịu cạnh tranh giá rẻ; cơ hội tận dụng hàng tiêu dùng giá hợp lý để tối ưu hóa tỷ lệ tiết kiệm đầu tư.

@@ -40,4 +40,5 @@ Back-link: [INDEX.md](../../INDEX.md) · [questions README](README.md)
 ## 4. Tài liệu & Artifacts liên quan
 - [`fed-funds-rate-impact.md`](../level-1-global-monetary/fed-funds-rate-impact.md) — Phân tích chi tiết cơ chế lãi suất FED, bảng tương quan các biến số vĩ mô và 4 kênh truyền dẫn VN.
 - [`level-1-global-monetary/README.md`](../level-1-global-monetary/README.md) — Tổng quan về chính sách tiền tệ toàn cầu và các NHTW lớn.
-- [`level-3-vietnam-transmission/README.md`](../level-3-vietnam-transmission/README.md) — Chi tiết cơ chế truyền dẫn vĩ mô vào kinh tế Việt Nam.
+- [`vietnam/README.md`](../vietnam/README.md) — Chi tiết cơ chế truyền dẫn vĩ mô vào kinh tế Việt Nam và liên hệ cá nhân.
+- [`04-10-global-liquidity-and-vietnam-capital-flows.md`](../vietnam/04-10-global-liquidity-and-vietnam-capital-flows.md) — Dòng vốn thanh khoản toàn cầu và tác động FII/SBV.

@@ -1,6 +1,6 @@
 # Vietnam - China Trade & Currency Linkage — Mối Liên kết Thương mại, Chuỗi Cung ứng & Tỷ giá VN - TQ
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-3 README](README.md) · [macro-economics README](../README.md)
+Back-link: [INDEX.md](../../INDEX.md) · [vietnam README](README.md) · [macro-economics README](../README.md)
 
 Tài liệu phân tích chuyên sâu cơ chế truyền dẫn từ nền kinh tế Trung Quốc đến Việt Nam thông qua chuỗi cung ứng nguyên phụ liệu, nguy cơ nhập khẩu giảm phát và rủi ro tỷ giá CNY/VND.
 
@@ -40,3 +40,11 @@ Cơ chế truyền dẫn này bắt nguồn trực tiếp từ chu kỳ kinh t�
 1. **Thận trọng với các nhóm ngành cạnh tranh trực tiếp với hàng Trung Quốc**: Sắt thép xây dựng, tôn mạ, hóa chất cơ bản, đồ nhựa gia dụng.
 2. **Ưu tiên các doanh nghiệp được hưởng lợi từ nguyên liệu đầu vào giá rẻ**: Các doanh nghiệp sản xuất gia công sử dụng nguyên liệu nhựa, hóa chất từ Trung Quốc nhưng có thị trường xuất khẩu thành phẩm sang Mỹ/EU.
 3. **Theo dõi sát chỉ số PPI của Trung Quốc và tỷ giá CNY/VND**: Đây là các chỉ báo dẫn dắt (*leading indicators*) cho áp lực cạnh tranh của hàng nội địa trong 1–2 quý tới.
+
+---
+
+## 4. Lan tỏa đến Tôi / Người Lao Động (Impact on Personal)
+
+Cơ chế này tác động trực tiếp đến công việc và túi tiền của người lao động Việt Nam:
+* Doanh nghiệp sản xuất nội địa gặp khó khăn sẽ cắt giảm lương, thưởng hoặc sa thải nhân sự.
+* Tham khảo hướng dẫn giải phóng tài chính tại: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).

@@ -1,6 +1,6 @@
 # Supply Chain & Logistics Impact on Vietnam — Tác động Logistics & Điểm nghẽn Hàng hải đến XNK Việt Nam
 
-Back-link: [INDEX.md](../../../INDEX.md) · [level-3 README](README.md) · [macro-economics README](../README.md)
+Back-link: [INDEX.md](../../INDEX.md) · [vietnam README](README.md) · [macro-economics README](../README.md)
 
 Tài liệu phân tích cơ chế truyền dẫn từ các xung đột địa chính trị, điểm nghẽn hàng hải quốc tế (Biển Đỏ, Suez) và cước tàu biển container đến biên lợi nhuận của các doanh nghiệp xuất nhập khẩu Việt Nam.
 
@@ -42,3 +42,12 @@ Cơ chế truyền dẫn này bắt nguồn từ các biến cố địa chính 
 
 1. **Định thời điểm đầu tư cổ phiếu vận tải biển/cảng biển**: Cổ phiếu vận tải biển (HAH, VOS) có tính đầu cơ cực cao theo chỉ số cước container quốc tế (SCFI, Drewry WCI). Chốt lời khi căng thẳng hàng hải có dấu hiệu hạ nhiệt.
 2. **Kiểm tra kỹ điều khoản hợp đồng của doanh nghiệp xuất khẩu**: Ưu tiên doanh nghiệp ký FOB dài hạn với các đối tác lớn có cam kết chia sẻ rủi ro cước tàu.
+
+---
+
+## 4. Lan tỏa đến Tôi / Người Lao Động (Impact on Personal)
+
+Căng thẳng logistics và đứt gãy chuỗi cung ứng hàng hải tác động cụ thể đến túi tiền và công việc của người đi làm:
+* Đơn hàng xuất khẩu bị đình trệ khiến các nhà máy dệt may, da giày, chế biến gỗ, thủy sản phải giảm giờ làm, cắt giảm tăng ca hoặc sa thải bớt lao động.
+* Hàng tiêu dùng nhập khẩu (đồ điện tử, gia dụng, sữa, mỹ phẩm) tăng giá do chi phí cước tàu đội lên, trực tiếp đẩy chi phí sinh hoạt hàng tháng tăng.
+* Tham khảo chiến lược ứng phó và bảo toàn tài chính cá nhân tại: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
