@@ -24,3 +24,4 @@ Mỗi file audit câu hỏi cần có các mục sau:
 | Ngày | File | Chủ đề câu hỏi |
 |------|------|----------------|
 | 04/10 | [`04-10-banking-mindsets-in-vn-stock.md`](04-10-banking-mindsets-in-vn-stock.md) | Mindsets cốt lõi khi đầu tư nhóm cổ phiếu ngân hàng VN |
+| 04/10 | [`04-10-etf-and-fund-certificates-overview.md`](04-10-etf-and-fund-certificates-overview.md) | Phân biệt & Tên gọi chung của Quỹ ETF và Chứng Chỉ Quỹ |

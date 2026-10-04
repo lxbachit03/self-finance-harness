@@ -30,6 +30,7 @@ Mọi tài liệu kiến thức trong thư mục `knowledge/` dù xuất phát t
 - [`04-10-the-mechanics-of-debt-and-borrowing.md`](04-10-the-mechanics-of-debt-and-borrowing.md) — Lý thuyết về Vay tiền, Tín dụng & Đòn bẩy nợ: Từ lý thuyết đòn bẩy đến bẫy nợ người đi làm.
 - [`04-10-banking-system-and-fractional-reserve.md`](04-10-banking-system-and-fractional-reserve.md) — Lý thuyết Hệ thống Ngân hàng & Dự trữ Phân đoạn: Cơ chế tạo tiền và rủi ro rút tiền hàng loạt (Bank Run).
 - [`04-10-central-banks-and-monetary-policy.md`](04-10-central-banks-and-monetary-policy.md) — Lý thuyết về Ngân hàng Trung ương (FED, SBV) & Chính sách Tiền tệ: Chiếc van điều tiết sinh mệnh kinh tế.
+- [`04-10-collective-investment-schemes-and-etf.md`](04-10-collective-investment-schemes-and-etf.md) — Lý thuyết Phương tiện Đầu tư Tập thể (CIS), Quỹ Mở & Quỹ ETF: Giải pháp dân chủ hóa sở hữu tài sản cho người lao động.
 
 ---
 
