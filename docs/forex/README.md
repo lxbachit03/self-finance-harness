@@ -18,3 +18,4 @@ _(chưa có knowledge doc nào)_
 - Tiếng Việt, finance terms giữ English.
 - Tài liệu phân tích định kỳ (dated docs, state) thuộc control plane: `../../docs-harness/forex/`.
 - Mindsets riêng cho domain nằm ở `mindsets/` — mỗi mindset 1 doc evergreen theo quy ước trong `mindsets/README.md`.
+- Lịch sử câu hỏi của người dùng thuộc domain nằm ở [questions/](questions/README.md) — mỗi câu hỏi được audit theo định dạng `{DD}-{MM}-<slug>.md`.

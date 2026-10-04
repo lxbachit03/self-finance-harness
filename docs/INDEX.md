@@ -18,8 +18,9 @@ Top-Down entry point cho kiến thức nền. Cây này chứa tài liệu everg
 3. **Evergreen** — knowledge doc không dated: `<topic>.md` kebab-case (vd `compound-interest.md`). Tài liệu dated (phân tích định kỳ, state) chỉ thuộc `docs-harness/`.
 4. **Ngôn ngữ** — tiếng Việt, finance terms giữ English.
 5. **Path integrity** — không bao giờ ghi path không tồn tại: trước khi reference một path (kể cả relative `../`), verify tồn tại trên disk; khi xóa/đổi tên folder, cập nhật mọi reference cùng lúc.
+6. **Questions audit** — lịch sử câu hỏi của người dùng được audit vào `docs/<domain>/questions/{DD}-{MM}-<slug>.md` mỗi khi người dùng đặt câu hỏi về domain đó.
 
 ## Quick state
 
-- Knowledge domains: 4 — chưa có knowledge doc nào (chỉ README); mỗi domain có `mindsets/` (chưa có mindset nào)
-- Last improvement: 2026-10-03 (path integrity: rule #5 + fix broken refs sau khi user xóa banking/analysis/; Jev: index_and_template 0.68)
+- Knowledge domains: 4 — mỗi domain có `questions/` (`{DD}-{MM}-<slug>.md`); stocks-vn có knowledge docs, 3 banking mindsets và câu hỏi audit ngày 04/10; các domain khác scaffolded
+- Last improvement: 2026-10-04 (thiết lập questions audit cho 4 domains, audit câu hỏi banking mindsets 04/10)

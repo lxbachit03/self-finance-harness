@@ -20,3 +20,4 @@ Không thuộc phạm vi: phương pháp crypto/forex/tiết kiệm — xem doma
 - Mindsets riêng cho domain nằm ở `mindsets/` — mỗi mindset 1 doc evergreen theo quy ước trong `mindsets/README.md`.
 - Sector folders theo nhóm ngành (vd `banking/` — ngân hàng, có `banks/`, `mindsets/`); dated sector analysis thuộc control plane.
 - Reference facts về thị trường VN (sessions, lịch giao dịch, lot/tick, settlement...) nằm ở `knowledge/market-facts/` — facts only, không phải phương pháp.
+- Lịch sử câu hỏi của người dùng thuộc domain nằm ở [questions/](questions/README.md) — mỗi câu hỏi được audit theo định dạng `{DD}-{MM}-<slug>.md`.

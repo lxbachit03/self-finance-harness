@@ -16,4 +16,9 @@ Chứa các mindsets khi đầu tư nhóm ngành ngân hàng: nguyên tắc, tri
 
 ## Mindsets
 
-_(chưa có mindset nào)_
+| Topic | File | Nội dung chính |
+|-------|------|----------------|
+| Banking is leverage business | [`banking-is-leverage-business.md`](banking-is-leverage-business.md) | Chất lượng tài sản quan trọng hơn tăng trưởng tín dụng; đòn bẩy 10–15x & rủi ro bất đối xứng |
+| Credit cycle investing | [`credit-cycle-investing.md`](credit-cycle-investing.md) | Đầu tư theo chu kỳ tín dụng & chu kỳ trích lập dự phòng; 4 pha kinh điển |
+| P/B and ROE valuation | [`pb-roe-valuation.md`](pb-roe-valuation.md) | Định giá P/B - ROE, hào kinh tế CASA bảo vệ NIM & tránh bẫy P/E |
+
