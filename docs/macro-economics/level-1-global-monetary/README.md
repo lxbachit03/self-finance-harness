@@ -18,6 +18,7 @@ Cấp độ ảnh hưởng cao nhất (Level 1) trong hệ thống kinh tế vĩ
 ## 2. Topics
 
 - [`fed-funds-rate-impact.md`](fed-funds-rate-impact.md) — Cơ chế điều hành lãi suất của FED, tác động đến tăng trưởng, lạm phát, giá cả hàng hóa và dòng vốn toàn cầu / Việt Nam.
+- [`boj-yen-carry-trade-and-ecb.md`](boj-yen-carry-trade-and-ecb.md) — Chính sách BOJ, cơ chế đảo chiều dòng vốn Yen Carry Trade, chính sách tiền tệ ECB và ảnh hưởng gián tiếp đến VN.
 
 ---
 

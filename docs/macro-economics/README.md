@@ -38,3 +38,7 @@ Thư mục kiến thức nền tảng về Kinh tế Vĩ mô (Macroeconomics): p
    - Dòng đầu tiên dưới tiêu đề phải có `Back-link: [INDEX.md](../../INDEX.md) · [level README](README.md)`.
    - Mỗi file kiến thức mới phải được đăng ký vào mục `Topics` trong `README.md` của level tương ứng.
 4. **Path integrity**: Xác minh sự tồn tại của file trước khi gắn liên kết.
+5. **Cross-Level Transmission Linking (Bắt buộc)**:
+   - Mọi tài liệu vĩ mô toàn cầu ở **Level 1 (Global Monetary)** hoặc **Level 2 (Trade & Commodities)** bắt buộc phải có mục *Liên hệ Truyền dẫn đến Việt Nam (Vietnam Transmission Linkage)* kèm liên kết tham chiếu sang tài liệu tương ứng ở **Level 3 (Vietnam Transmission)**.
+   - Ngược lại, mọi tài liệu ở **Level 3** bắt buộc phải có mục *Nguồn gốc Tác động Toàn cầu (Global Root Causes)* kèm liên kết dẫn ngược về tài liệu nguồn ở Level 1 hoặc Level 2.
+   - Đảm bảo tính liên kết hai chiều (Top-Down và Bottom-Up) xuyên suốt trong hệ thống kiến thức vĩ mô.

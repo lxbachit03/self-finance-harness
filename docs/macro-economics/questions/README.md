@@ -24,3 +24,4 @@ Mỗi file audit câu hỏi cần có các mục sau:
 | Ngày | File | Chủ đề câu hỏi |
 |------|------|----------------|
 | 04/10 | [`04-10-fed-rate-impact-on-economy-and-vietnam.md`](04-10-fed-rate-impact-on-economy-and-vietnam.md) | Tác động của lãi suất FED đến kinh tế thế giới, giá hàng hóa và Việt Nam |
+| 04/10 | [`04-10-non-fed-macro-impact-factors.md`](04-10-non-fed-macro-impact-factors.md) | Các nhân tố vĩ mô tác động ngoài FED đến kinh tế thế giới và Việt Nam |

@@ -99,3 +99,10 @@ Chính sách Lãi suất FED  ────┤
 | **Chính sách SBV** | Buộc phải thắt chặt / hút thanh khoản | Rộng cửa nới lỏng bơm thanh khoản rẻ |
 | **Dòng vốn Khối ngoại VN** | Bán ròng, rút vốn về Mỹ | Dòng tiền đảo chiều quay lại mua ròng |
 | **Thị trường VN-Index** | Định giá chịu áp lực chiết khấu | Hưởng lợi từ thanh khoản và định giá rẻ |
+
+---
+
+## 6. Liên hệ Truyền dẫn đến Việt Nam (Vietnam Transmission Linkage)
+
+Theo quy tắc truyền dẫn vĩ mô, cơ chế tác động của thanh khoản USD và chính sách FED lên tỷ giá và dòng vốn Việt Nam được nghiên cứu chi tiết tại:
+* [Dòng vốn Thanh khoản Toàn cầu & Lan tỏa đến Việt Nam](../level-3-vietnam-transmission/global-liquidity-and-vietnam-capital-flows.md) — Phân tích chi tiết kênh tỷ giá USD/VND, phản ứng chính sách SBV và dòng vốn khối ngoại (FII).
