@@ -20,6 +20,7 @@ Cấp độ ảnh hưởng trung gian (Level 2) trong hệ thống kinh tế vĩ
 - [`china-economic-cycle-and-deflation.md`](china-economic-cycle-and-deflation.md) — Chu kỳ kinh tế Trung Quốc, khủng hoảng bất động sản, nguy cơ xuất khẩu giảm phát và chính sách PBOC.
 - [`geopolitics-and-maritime-chokepoints.md`](geopolitics-and-maritime-chokepoints.md) — Điểm nghẽn hàng hải huyết mạch (Biển Đỏ, Suez, Malacca), cước vận tải biển container và chiến tranh công nghệ.
 - [`energy-commodities-and-food-security.md`](energy-commodities-and-food-security.md) — Thị trường dầu thô OPEC+, kim loại cơ bản, an ninh lương thực và biến đổi khí hậu.
+- [`consumerism-and-debt-trap.md`](consumerism-and-debt-trap.md) — Cỗ máy tiếp thị tiêu dùng, bẫy nợ tín dụng, lifestyle creep và cơ chế thao túng tâm lý người lao động.
 
 ---
 

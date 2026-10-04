@@ -23,5 +23,5 @@ Top-Down entry point cho kiến thức nền. Cây này chứa tài liệu everg
 
 ## Quick state
 
-- Knowledge domains: 5 — mỗi domain có `questions/` (`{DD}-{MM}-<slug>.md`); macro-economics hoàn thiện 3 levels với 9 tài liệu cross-linked theo rule truyền dẫn đến VN; stocks-vn có knowledge docs, 3 banking mindsets và câu hỏi audit 04/10; các domain khác scaffolded
-- Last improvement: 2026-10-04 (phân bổ 5 trụ cột vĩ mô vào macro-economics với rule liên kết truyền dẫn đa tầng sang Level 3 VN)
+- Knowledge domains: 5 — mỗi domain có `questions/` (`{DD}-{MM}-<slug>.md`); macro-economics hoàn thiện 3 levels với 13 tài liệu cross-linked & lộ trình tích sản cho người lao động; stocks-vn có knowledge docs, 3 banking mindsets và câu hỏi audit 04/10; các domain khác scaffolded
+- Last improvement: 2026-10-04 (phân bổ kiến thức cỗ máy tiền tệ, cỗ máy tiêu dùng và lộ trình tích sản cho người lao động VN vào 3 levels)

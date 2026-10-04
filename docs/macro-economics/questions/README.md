@@ -25,3 +25,4 @@ Mỗi file audit câu hỏi cần có các mục sau:
 |------|------|----------------|
 | 04/10 | [`04-10-fed-rate-impact-on-economy-and-vietnam.md`](04-10-fed-rate-impact-on-economy-and-vietnam.md) | Tác động của lãi suất FED đến kinh tế thế giới, giá hàng hóa và Việt Nam |
 | 04/10 | [`04-10-non-fed-macro-impact-factors.md`](04-10-non-fed-macro-impact-factors.md) | Các nhân tố vĩ mô tác động ngoài FED đến kinh tế thế giới và Việt Nam |
+| 04/10 | [`04-10-who-controls-the-money-game-and-how-to-escape.md`](04-10-who-controls-the-money-game-and-how-to-escape.md) | Ai thao túng cuộc chơi tiền tệ & lối thoát cho người làm công ăn lương |

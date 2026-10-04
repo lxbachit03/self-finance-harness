@@ -23,6 +23,7 @@ Cấp độ ứng dụng và truyền dẫn (Level 3) trong hệ thống kinh t�
 - [`supply-chain-and-logistics-impact-on-vietnam.md`](supply-chain-and-logistics-impact-on-vietnam.md) — Kênh truyền dẫn từ điểm nghẽn hàng hải (Biển Đỏ, Suez) và cước container tàu biển đến xuất nhập khẩu và rủi ro điều tra lẩn tránh thuế.
 - [`energy-prices-and-vietnam-inflation.md`](energy-prices-and-vietnam-inflation.md) — Kênh truyền dẫn từ giá dầu thô OPEC+ và lương thực toàn cầu đến rổ CPI, giá điện và biên lợi nhuận doanh nghiệp VN.
 - [`china-plus-one-fdi-and-vietnam-growth.md`](china-plus-one-fdi-and-vietnam-growth.md) — Cơ hội từ làn sóng dịch chuyển sản xuất China + 1, thu hút FDI công nghệ cao, thách thức thuế tối thiểu toàn cầu (GMT) và các động lực nội tại (Đầu tư công, Quy hoạch điện VIII).
+- [`wage-earner-wealth-accumulation-and-escape.md`](wage-earner-wealth-accumulation-and-escape.md) — Lộ trình tích lũy tài sản & thoát khỏi bẫy tiền tệ cho người làm công ăn lương VN: phân biệt tài sản vs tiêu sản, từ bán sức lao động sang sở hữu cỗ máy in tiền qua TTCK VN, tích sản DCA và lãi kép.
 
 ---
 
