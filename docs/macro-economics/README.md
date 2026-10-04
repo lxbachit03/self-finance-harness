@@ -8,20 +8,79 @@ Thư mục kiến thức nền tảng về Kinh tế Vĩ mô (Macroeconomics): p
 
 ## 1. Bản đồ Cấu trúc Cây Tác động (Impact Tree)
 
+```mermaid
+flowchart TD
+    subgraph WORLD["1. CẤP ĐỘ THẾ GIỚI (GLOBAL MACRO)"]
+        L1_FED["Lãi suất FED & Sức mạnh USD (Level 1)"]
+        L1_BOJ["BOJ Yen Carry Trade & ECB (Level 1)"]
+        L1_FIAT["Tiền Pháp định & Hiệu ứng Cantillon (Level 1)"]
+        L2_CHINA["Chu kỳ Kinh tế TQ & Giảm phát (Level 2)"]
+        L2_CHOKE["Điểm nghẽn Hàng hải Biển Đỏ (Level 2)"]
+        L2_COMMODITY["Dầu mỏ OPEC+ & An ninh Lương thực (Level 2)"]
+        L2_DEBT["Cỗ máy Tiêu dùng & Bẫy Nợ (Level 2)"]
+    end
+
+    subgraph VIETNAM["2. CẤP ĐỘ VIỆT NAM (vietnam/)"]
+        VN_LIQ["Thanh khoản, Tỷ giá USD/VND & Dòng vốn FII"]
+        VN_CHINA["Thương mại, Nguyên phụ liệu & Tỷ giá CNY/VND"]
+        VN_LOGISTICS["Cước Vận tải Biển & Đơn hàng XNK"]
+        VN_ENERGY["Rổ CPI, Xăng dầu & Chi phí Điện năng"]
+        VN_FDI["Làn sóng China+1 & Thu hút Vốn FDI"]
+    end
+
+    subgraph PERSONAL["3. CẤP ĐỘ TÔI - NGƯỜI LAO ĐỘNG (vietnam/personal/)"]
+        ME_RATE["Lãi suất Vay Mua nhà / Mua xe"]
+        ME_JOB["Thu nhập, Thưởng & Cơ hội Việc làm"]
+        ME_COST["Chi phí Sinh hoạt Thiết yếu & Tiền chợ"]
+        ME_ESCAPE["Lộ trình Tích lũy Tài sản Thực & Thoát Bẫy Tiền tệ"]
+    end
+
+    %% Dòng truyền dẫn từ Thế giới đến Việt Nam
+    L1_FED -->|"Chênh lệch lãi suất & áp lực tỷ giá"| VN_LIQ
+    L1_BOJ -->|"Rút ròng dòng vốn đầu tư gián tiếp"| VN_LIQ
+    L2_CHINA -->|"Áp lực hàng giá rẻ & đứt gãy cung ứng"| VN_CHINA
+    L2_CHINA -->|"Thúc đẩy tái cơ cấu chuỗi cung ứng"| VN_FDI
+    L2_CHOKE -->|"Chi phí cước tàu container vọt tăng"| VN_LOGISTICS
+    L2_CHOKE -->|"Dịch chuyển nhà máy sản xuất"| VN_FDI
+    L2_COMMODITY -->|"Chi phí nhập khẩu năng lượng & phân bón"| VN_ENERGY
+
+    %% Dòng truyền dẫn từ Việt Nam đến Tôi
+    VN_LIQ -->|"Lãi suất điều hành tăng / thắt tín dụng"| ME_RATE
+    VN_LIQ -->|"Biến động định giá cổ phiếu VN-Index"| ME_ESCAPE
+    VN_CHINA -->|"Biên lợi nhuận DN nội địa bị bào mòn"| ME_JOB
+    VN_LOGISTICS -->|"Đơn hàng gia công bị hoãn/hủy"| ME_JOB
+    VN_ENERGY -->|"Lạm phát chi phí đẩy hàng tiêu dùng"| ME_COST
+    VN_FDI -->|"Nhu cầu nhân lực kỹ thuật cao & KCN"| ME_JOB
+    VN_FDI --> ME_ESCAPE
+
+    %% Dòng truyền dẫn trực tiếp từ Thế giới đến Tôi
+    L1_FIAT ==>|"Thuế lạm phát ngầm ăn mòn tiền lương"| ME_ESCAPE
+    L2_DEBT ==>|"Bẫy nợ tín dụng & lối mòn Rat Race"| ME_ESCAPE
+    ME_RATE --> ME_ESCAPE
+    ME_JOB --> ME_ESCAPE
+    ME_COST --> ME_ESCAPE
 ```
-[Level 1: Global Monetary] & [Level 2: Trade & Commodities]
-         (Nội dung thế giới / toàn cầu)
-                      │
-                      ├─────────────────────────────────────────┐
-                      ▼                                         ▼
-            [vietnam/ (Cấp độ Việt Nam)]             [vietnam/personal/]
-  (Tỷ giá, SBV, Xuất nhập khẩu, FDI, CPI...)      (Ảnh hưởng trực tiếp từ Thế giới)
-                      │                                         ▲
-                      └─────────────────────────────────────────┘
-                                       ▼
-                       [vietnam/personal/ (Tôi - Người làm công ăn lương)]
-                 (Tích lũy tài sản, sức mua tiền lương, chi phí sinh hoạt, bẫy nợ...)
-```
+
+### Mô tả Ngắn gọn Các Nhánh Truyền dẫn Chính & Reference Links
+
+1. **Nhánh Thanh khoản & Lãi suất**:
+   - *Luồng*: [`FED`](level-1-global-monetary/fed-funds-rate-impact.md) / [`BOJ & ECB`](level-1-global-monetary/boj-yen-carry-trade-and-ecb.md) $\rightarrow$ [`vietnam/04-10-global-liquidity-and-vietnam-capital-flows.md`](vietnam/04-10-global-liquidity-and-vietnam-capital-flows.md) $\rightarrow$ [`vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md`](vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
+   - *Tác động*: Chênh lệch lãi suất USD/VND buộc SBV can thiệp thanh khoản; người lao động chịu chi phí lãi vay tăng cao khi vay mua nhà, nhưng mở ra cơ hội tích sản cổ phiếu khi định giá bị chiết khấu.
+2. **Nhánh Thương mại & Chuỗi Cung ứng Trung Quốc**:
+   - *Luồng*: [`Trung Quốc Giảm phát`](level-2-trade-commodities/china-economic-cycle-and-deflation.md) $\rightarrow$ [`vietnam/04-10-vietnam-china-trade-and-currency-linkage.md`](vietnam/04-10-vietnam-china-trade-and-currency-linkage.md) $\rightarrow$ [`vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md`](vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
+   - *Tác động*: Hàng giá rẻ tràn vào đe dọa các doanh nghiệp sản xuất nội địa, ảnh hưởng trực tiếp đến thu nhập và việc làm của công nhân viên.
+3. **Nhánh Địa chính trị & Logistics Hàng hải**:
+   - *Luồng*: [`Điểm nghẽn Biển Đỏ`](level-2-trade-commodities/geopolitics-and-maritime-chokepoints.md) $\rightarrow$ [`vietnam/04-10-supply-chain-and-logistics-impact-on-vietnam.md`](vietnam/04-10-supply-chain-and-logistics-impact-on-vietnam.md) $\rightarrow$ [`vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md`](vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
+   - *Tác động*: Cước tàu container tăng đột biến khiến các ngành xuất khẩu (thủy sản, đồ gỗ, dệt may) sụt giảm lợi nhuận, đình trệ tăng ca.
+4. **Nhánh Giá Năng lượng & An ninh Lương thực**:
+   - *Luồng*: [`Dầu OPEC+ & Lương thực`](level-2-trade-commodities/energy-commodities-and-food-security.md) $\rightarrow$ [`vietnam/04-10-energy-prices-and-vietnam-inflation.md`](vietnam/04-10-energy-prices-and-vietnam-inflation.md) $\rightarrow$ [`vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md`](vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
+   - *Tác động*: Giá xăng dầu và giá điện tăng làm tăng vọt chi phí sinh hoạt hàng ngày, trực tiếp bào mòn sức mua của tiền lương.
+5. **Nhánh Tái cấu trúc Chuỗi cung ứng & Dòng vốn FDI**:
+   - *Luồng*: [`China+1 & Friend-shoring`](level-2-trade-commodities/geopolitics-and-maritime-chokepoints.md) $\rightarrow$ [`vietnam/04-10-china-plus-one-fdi-and-vietnam-growth.md`](vietnam/04-10-china-plus-one-fdi-and-vietnam-growth.md) $\rightarrow$ [`vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md`](vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
+   - *Tác động*: Thu hút đại bàng công nghệ (Apple, Samsung, bán dẫn), mở ra cơ hội việc làm thu nhập cao nhưng đẩy giá đất/nhà ở tại các thủ phủ KCN lên cao.
+6. **Nhánh Truyền dẫn Trực tiếp Thế giới $\rightarrow$ Tôi**:
+   - *Luồng*: [`Tiền Pháp định`](level-1-global-monetary/fiat-currency-and-cantillon-effect.md) + [`Cỗ máy Tiêu dùng`](level-2-trade-commodities/consumerism-and-debt-trap.md) $\Longrightarrow$ [`vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md`](vietnam/personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
+   - *Tác động*: Đòn đánh kép từ "thuế lạm phát vô hình" và "bẫy nợ tiêu dùng trả góp" giam cầm người đi làm trong vòng xoáy làm việc để trả nợ. Lối thoát duy nhất là chuyển đổi sang sở hữu tài sản thật và cổ phần doanh nghiệp.
 
 | Thư mục | Cấp độ | Phạm vi & Trọng tâm |
 |---|---|---|

@@ -42,5 +42,18 @@ Cơ chế truyền dẫn này bắt nguồn từ các quyết định lãi suấ
 
 ## 4. Lan tỏa đến Tôi / Người Lao Động (Impact on Personal)
 
-* Thanh khoản hệ thống bị thắt chặt sẽ đẩy lãi suất vay mua nhà/mua xe của người đi làm tăng cao.
-* Tham khảo hướng dẫn quản trị tài chính tại: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
+```mermaid
+flowchart LR
+    L1["1. THẾ GIỚI (Level 1)<br/>FED giữ lãi suất cao / BOJ tăng lãi suất"]
+    VN["2. VIỆT NAM (vietnam/)<br/>Áp lực tỷ giá USD/VND -> SBV hút tín phiếu -> FII bán ròng"]
+    ME["3. TÔI (vietnam/personal/)<br/>Lãi vay mua nhà tăng cao & Cơ hội gom cổ phiếu định giá rẻ"]
+
+    L1 -->|"Chênh lệch lãi suất âm"| VN
+    VN -->|"Chi phí tín dụng & cơ hội đầu tư"| ME
+```
+
+### Mô tả Ngắn gọn & Reference Links:
+* **Từ Thế giới sang Việt Nam**: Khi [FED neo lãi suất cao](../level-1-global-monetary/fed-funds-rate-impact.md) hoặc [BOJ đảo chiều Carry Trade](../level-1-global-monetary/boj-yen-carry-trade-and-ecb.md), áp lực tỷ giá khiến SBV phải hút thanh khoản VND, đẩy lãi suất liên ngân hàng lên và kích hoạt đợt bán ròng của khối ngoại.
+* **Từ Việt Nam đến Tôi**: 
+  1. *Rủi ro*: Mặt bằng lãi suất huy động và cho vay của các ngân hàng thương mại tăng, đẩy chi phí trả góp mua nhà/mua xe của người đi làm lên cao.
+  2. *Cơ hội*: Định giá toàn thị trường chứng khoán bị chiết khấu mở ra vùng giá hấp dẫn cho chiến lược tích sản dài hạn. Chi tiết lộ trình: [Lộ trình Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).

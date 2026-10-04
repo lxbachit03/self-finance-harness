@@ -44,7 +44,18 @@ Cơ chế truyền dẫn này bắt nguồn từ chu kỳ thị trường năng 
 
 ## 4. Lan tỏa đến Tôi / Người Lao Động (Impact on Personal)
 
-Biến động giá năng lượng và lương thực là kênh truyền dẫn tấn công trực tiếp và nhanh nhất vào túi tiền người đi làm:
-* Giá xăng dầu và tiền điện tăng làm chi phí sinh hoạt thiết yếu (xăng xe, hóa đơn điện máy lạnh mùa hè, tiền ăn uống ngoài hàng quán) tăng ngay lập tức.
-* Lạm phát thực tế đối với người làm công ăn lương thường cao hơn nhiều so với CPI công bố, làm giảm sức mua thực của tiền lương.
-* Tham khảo chiến lược phòng vệ lạm phát và tích lũy tài sản thực tại: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
+```mermaid
+flowchart LR
+    L2["1. THẾ GIỚI (Level 2)<br/>Giá dầu OPEC+ & Khủng hoảng lương thực El Niño"]
+    VN["2. VIỆT NAM (vietnam/)<br/>Xăng dầu, Giá điện & Chi phí vận chuyển nội địa tăng"]
+    ME["3. TÔI (vietnam/personal/)<br/>Hóa đơn sinh hoạt vọt tăng & Sức mua tiền lương bị xói mòn"]
+
+    L2 -->|"Chi phí năng lượng & nông sản nhập khẩu"| VN
+    VN -->|"Lạm phát chi phí đẩy vào rổ CPI thực tế"| ME
+```
+
+### Mô tả Ngắn gọn & Reference Links:
+* **Từ Thế giới sang Việt Nam**: Biến động giá [Năng lượng & Lương thực Toàn cầu](../level-2-trade-commodities/energy-commodities-and-food-security.md) lan truyền vào Việt Nam qua giá nhập khẩu xăng dầu thành phẩm, than đá và khí LNG, tạo áp lực tăng giá bán lẻ xăng dầu và giá điện sinh hoạt của EVN.
+* **Từ Việt Nam đến Tôi**:
+  1. *Đòn đánh trực diện vào túi tiền*: Tiền xăng xe hàng ngày, hóa đơn tiền điện máy lạnh và tiền ăn uống/thực phẩm ngoài hàng quán tăng vọt. Mức tăng giá sinh hoạt thực tế đối với người lao động thành thị thường cao hơn nhiều so với con số CPI bình quân công bố.
+  2. *Giải pháp phòng vệ*: Không giữ quá nhiều tiền mặt nhàn rỗi; tái cơ cấu chi tiêu thiết yếu và chuyển dịch tiền tiết kiệm vào các tài sản có khả năng phòng hộ lạm phát (cổ phiếu doanh nghiệp hưởng lợi từ năng lượng/thực phẩm, vàng tích trữ). Hướng dẫn chi tiết: [Lộ trình Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).

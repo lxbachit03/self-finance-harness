@@ -45,6 +45,18 @@ Cơ chế truyền dẫn này bắt nguồn trực tiếp từ chu kỳ kinh t�
 
 ## 4. Lan tỏa đến Tôi / Người Lao Động (Impact on Personal)
 
-Cơ chế này tác động trực tiếp đến công việc và túi tiền của người lao động Việt Nam:
-* Doanh nghiệp sản xuất nội địa gặp khó khăn sẽ cắt giảm lương, thưởng hoặc sa thải nhân sự.
-* Tham khảo hướng dẫn giải phóng tài chính tại: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
+```mermaid
+flowchart LR
+    L2["1. THẾ GIỚI (Level 2)<br/>Trung Quốc suy yếu nội địa & Dư thừa công suất"]
+    VN["2. VIỆT NAM (vietnam/)<br/>Hàng giá rẻ đổ bộ & Biên lợi nhuận DN sản xuất nội địa bị ép"]
+    ME["3. TÔI (vietnam/personal/)<br/>Rủi ro cắt giảm lương thưởng & Cơ hội tối ưu hóa chi phí tiêu dùng"]
+
+    L2 -->|"Xuất khẩu giảm phát & CNY mất giá"| VN
+    VN -->|"Thu nhập việc làm & chi phí sinh hoạt"| ME
+```
+
+### Mô tả Ngắn gọn & Reference Links:
+* **Từ Thế giới sang Việt Nam**: Tình trạng [Kinh tế Trung Quốc Giảm phát](../level-2-trade-commodities/china-economic-cycle-and-deflation.md) buộc nước này hạ giá hàng hóa xuất khẩu. Đồng thời tỷ giá CNY mất giá khiến hàng hóa Trung Quốc tràn vào Việt Nam với giá rẻ chưa từng có.
+* **Từ Việt Nam đến Tôi**:
+  1. *Rủi ro việc làm*: Nhân sự làm việc tại các nhà máy sắt thép, vật liệu xây dựng, hóa chất, may mặc nội địa chịu nguy cơ bị giảm lương, chậm thưởng hoặc sa thải khi doanh nghiệp mất thị phần.
+  2. *Hành động cá nhân*: Tận dụng mặt bằng giá rẻ của hàng tiêu dùng để gia tăng tỷ lệ tiết kiệm, kiên quyết chuyển hóa tiền lương sang tài sản thực. Xem chi tiết: [Lộ trình Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).

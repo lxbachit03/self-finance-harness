@@ -35,7 +35,44 @@ Tại Việt Nam, các con số thống kê qua nhiều thập kỷ chỉ ra m�
 
 ---
 
-## 3. Lộ trình 4 Bước Chuyển đổi Vị thế Thoát khỏi Cuộc chơi
+## 3. Sơ đồ Chuỗi Tác động & Lộ trình Thoát Bẫy Tiền tệ
+
+```mermaid
+flowchart TD
+    subgraph MACRO_FORCES["1. LỰC ĐẨY VĨ MÔ THẾ GIỚI & VIỆT NAM"]
+        F1["In tiền M2 +14%/năm & Hiệu ứng Cantillon"]
+        F2["Cỗ máy Tiêu dùng & Tiếp thị giăng bẫy nợ"]
+        F3["Giá năng lượng, Lương thực & Lạm phát chi phí đẩy"]
+    end
+
+    subgraph TRAP["2. BẪY TÀI CHÍNH CỦA NGƯỜI ĐI LÀM (RAT RACE)"]
+        T1["Chỉ đi làm kiếm lương & Giữ tiền gửi tiết kiệm lãi thấp"]
+        T2["Mua sắm tiêu sản trả góp, quẹt thẻ tín dụng bốc đồng"]
+        T3["Lương tăng 6-8% bị giá nhà đất tăng 15% bỏ xa"]
+    end
+
+    subgraph ROADMAP["3. LỘ TRÌNH 4 BƯỚC GIẢI PHÓNG VỊ THẾ"]
+        S1["Bước 1: Giác ngộ phân biệt Tài sản thật vs Tiêu sản"]
+        S2["Bước 2: Cắt đứt nợ xấu & Nâng Savings Rate lên 35-50%"]
+        S3["Bước 3: Chuyển vị thế sang Đồng sở hữu Cổ phần qua TTCK"]
+        S4["Bước 4: Kỷ luật DCA hàng tháng & Tận dụng sức mạnh Lãi kép"]
+    end
+
+    subgraph FREEDOM["4. ĐÍCH ĐẾN: TỰ DO TÀI CHÍNH"]
+        FIN["Dòng tiền cổ tức + Giá trị tài sản ròng vượt chi phí sống"]
+    end
+
+    F1 & F2 & F3 --> T1 & T2 & T3
+    T1 & T2 & T3 ==>|"Thức tỉnh & Chuyển đổi"| S1
+    S1 --> S2
+    S2 --> S3
+    S3 --> S4
+    S4 ==> FREEDOM
+```
+
+---
+
+## 4. Chi tiết Lộ trình 4 Bước Chuyển đổi Vị thế Thoát khỏi Cuộc chơi
 
 ### Bước 1: Giác ngộ sâu sắc — Phân biệt Tài sản thật vs. Tiêu sản
 * **Tiêu sản**: Bất kỳ thứ gì lấy tiền ra khỏi túi bạn theo thời gian (xe cộ, đồ hiệu, đồ công nghệ chạy theo mốt, điện thoại trả góp).
@@ -60,7 +97,7 @@ Là một người bình thường không có vốn lớn, **Thị trường Ch�
 
 ---
 
-## 4. Ma trận Phân bổ Dòng tiền Hàng tháng Mẫu (Mô hình 50 / 15 / 35 Tăng tốc)
+## 5. Ma trận Phân bổ Dòng tiền Hàng tháng Mẫu (Mô hình 50 / 15 / 35 Tăng tốc)
 
 Dành cho người lao động bình thường trong giai đoạn tích lũy ban đầu:
 
@@ -72,6 +109,6 @@ Dành cho người lao động bình thường trong giai đoạn tích lũy ban
 
 ---
 
-## 5. Kết luận cho BALE
+## 6. Kết luận cho BALE
 
 Thoát khỏi cỗ máy thao túng không phải là một sự kiện diễn ra sau một đêm, mà là một **tiến trình rèn luyện kỷ luật tư duy**. Khi bạn hiểu rõ bản chất của tiền pháp định và cỗ máy tiêu dùng, bạn sẽ nhìn tiền lương không phải là đích đến, mà là nguồn nguyên liệu quý giá để mua lại quyền tự do làm chủ cuộc đời mình.

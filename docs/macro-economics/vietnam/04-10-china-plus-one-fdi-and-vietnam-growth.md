@@ -51,7 +51,19 @@ Cơ chế này bắt nguồn từ căng thẳng thương mại Mỹ - Trung và 
 
 ## 4. Lan tỏa đến Tôi / Người Lao Động (Impact on Personal)
 
-Dòng vốn FDI và đầu tư công mở ra cả cơ hội lẫn sự phân hóa mạnh mẽ cho người làm công ăn lương:
-* **Cơ hội nâng cao thu nhập**: Xuất hiện nhiều việc làm chất lượng cao trong ngành bán dẫn, điện tử, IT, logistics nếu người lao động kịp thời nâng cấp kỹ năng nghề nghiệp và ngoại ngữ.
-* **Thách thức chi phí sinh hoạt & giá nhà**: Dòng vốn FDI đổ về kéo theo giá đất, giá nhà trọ và chi phí dịch vụ xung quanh các thủ phủ công nghiệp (Bắc Ninh, Hải Phòng, Bình Dương, Đồng Nai) tăng vọt, gây áp lực an cư cho người lao động nhập cư.
-* **Hành động chuyển đổi**: Tích lũy cổ phiếu các doanh nghiệp KCN và hạ tầng hàng đầu để cùng chia sẻ quả ngọt tăng trưởng quốc gia. Chi tiết tại: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
+```mermaid
+flowchart LR
+    L2["1. THẾ GIỚI (Level 2)<br/>Căng thẳng Mỹ - Trung & Chiến lược China+1"]
+    VN["2. VIỆT NAM (vietnam/)<br/>Đại bàng công nghệ đổ bộ & Mở rộng hạ tầng KCN/Đầu tư công"]
+    ME["3. TÔI (vietnam/personal/)<br/>Cơ hội việc làm kỹ thuật cao vs Áp lực giá nhà đất KCN"]
+
+    L2 -->|"Dịch chuyển nhà máy sản xuất sang VN"| VN
+    VN -->|"Cơ cấu việc làm & chi phí an cư"| ME
+```
+
+### Mô tả Ngắn gọn & Reference Links:
+* **Từ Thế giới sang Việt Nam**: Làn sóng [Tái cấu trúc Chuỗi cung ứng Toàn cầu](../level-2-trade-commodities/geopolitics-and-maritime-chokepoints.md) thúc đẩy các tập đoàn đa quốc gia đầu tư hàng chục tỷ USD vào Việt Nam, kích hoạt làn sóng giải ngân đầu tư công và hạ tầng điện/khu công nghiệp.
+* **Từ Việt Nam đến Tôi**:
+  1. *Cơ hội*: Người lao động có cơ hội chuyển đổi từ công việc phổ thông sang các vị trí kỹ thuật, quản lý chất lượng cao trong ngành bán dẫn, điện tử với mức thu nhập vượt bậc nếu chủ động nâng cao năng lực.
+  2. *Thách thức*: Đất đai và giá nhà trọ xung quanh các vùng kinh tế trọng điểm (Bắc Ninh, Hải Phòng, Bình Dương, Đồng Nai) tăng phi mã, đòi hỏi người đi làm phải sớm có chiến lược tích sản tài sản thực để không bị bỏ lại phía sau.
+  3. *Hành động*: Tham gia đồng sở hữu doanh nghiệp phát triển KCN và hạ tầng thông qua thị trường chứng khoán: [Lộ trình Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).

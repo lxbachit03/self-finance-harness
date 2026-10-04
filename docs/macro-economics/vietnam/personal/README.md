@@ -8,17 +8,51 @@ Thư mục tận cùng của chuỗi tác động hình cây (**Thế giới $\r
 
 ## 1. Bản đồ Lan tỏa Tác động vào Bản thân
 
+```mermaid
+flowchart TD
+    subgraph INPUTS["1. CÁC LỰC ĐẨY VĨ MÔ TÁC ĐỘNG VÀO TÔI"]
+        IN_FIAT["In Tiền M2 & Hiệu ứng Cantillon (Level 1)"]
+        IN_CONSUME["Cỗ máy Tiếp thị Tiêu dùng & Bẫy Nợ (Level 2)"]
+        IN_VN_MACRO["Lãi suất SBV, Tỷ giá & Lạm phát Chi phí (Việt Nam)"]
+        IN_VN_FDI["Làn sóng FDI & Phân hóa Thu nhập (Việt Nam)"]
+    end
+
+    subgraph PAIN_POINTS["2. ÁP LỰC ĐÈ NẶNG LÊN NGƯỜI ĐI LÀM"]
+        P1["Tiền lương thực tế bị xói mòn (-5% đến -10%/năm)"]
+        P2["Lãi vay mua nhà neo cao, áp lực trả nợ hàng tháng"]
+        P3["Vòng xoáy Rat Race: Kiếm tiền - Tiêu xài - Trả góp"]
+    end
+
+    subgraph DEFENSE["3. CHIẾN LƯỢC CHUYỂN ĐỔI VỊ THẾ & PHÒNG VỆ"]
+        S1["Triệt tiêu nợ tiêu dùng, thẻ tín dụng & BNPL"]
+        S2["Tối ưu hóa tỷ lệ tiết kiệm (Savings Rate 30% - 50%)"]
+        S3["Quy tắc Trả cho mình trước (Pay Yourself First)"]
+    end
+
+    subgraph FREEDOM["4. ĐÍCH ĐẾN TỰ DO TÀI CHÍNH BỀN VỮNG"]
+        GOAL["Tích sản Cổ phiếu Doanh nghiệp Tốt (DCA) + Vàng Vật chất<br/>Đồng sở hữu cỗ máy in tiền nền kinh tế"]
+    end
+
+    IN_FIAT ==> P1
+    IN_CONSUME ==> P3
+    IN_VN_MACRO --> P1
+    IN_VN_MACRO --> P2
+    IN_VN_FDI --> P1
+
+    P1 & P2 & P3 --> S1
+    S1 --> S2
+    S2 --> S3
+    S3 ==> GOAL
 ```
-[Biến số Toàn cầu / Việt Nam]
-  Lãi suất FED, Lạm phát xăng dầu, Tỷ giá USD/VND, Chính sách SBV
-                     │
-                     ▼
-[Tác động trực tiếp vào Tôi]
-  ├── Tiền lương thực nhận (bị lạm phát bào mòn)
-  ├── Lãi suất vay mua nhà / mua xe (tăng/giảm theo chu kỳ)
-  ├── Nguy cơ việc làm / sa thải (khi kinh tế suy thoái)
-  └── Sức mua của tài sản tích lũy (bị cung tiền M2 pha loãng)
-```
+
+### Mô tả Ngắn gọn & Reference Links Cấp độ Bản thân
+
+1. **Hiểu rõ nguồn gốc áp lực tài chính**:
+   - Mất giá sức mua tiền lương xuất phát từ [Hiệu ứng Cantillon & Tiền pháp định](../../level-1-global-monetary/fiat-currency-and-cantillon-effect.md) và [Lạm phát chi phí đẩy](../04-10-energy-prices-and-vietnam-inflation.md).
+   - Tâm lý muốn mua sắm phô trương xuất phát từ [Cỗ máy Tiếp thị Tiêu dùng](../../level-2-trade-commodities/consumerism-and-debt-trap.md).
+   - Biến động lãi suất vay xuất phát từ [Thanh khoản & Tỷ giá SBV](../04-10-global-liquidity-and-vietnam-capital-flows.md).
+2. **Hành động cốt lõi**:
+   - Đọc hướng dẫn thực chiến chi tiết tại: [`04-10-wage-earner-wealth-accumulation-and-escape.md`](04-10-wage-earner-wealth-accumulation-and-escape.md) để nắm ma trận phân bổ dòng tiền 50 / 15 / 35 và chiến lược tích sản cổ phiếu hưởng lãi kép.
 
 ---
 

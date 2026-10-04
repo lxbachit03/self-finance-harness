@@ -23,5 +23,5 @@ Top-Down entry point cho kiến thức nền. Cây này chứa tài liệu everg
 
 ## Quick state
 
-- Knowledge domains: 5 — mỗi domain có `questions/` (`{DD}-{MM}-<slug>.md`); macro-economics cấu trúc cây Thế giới -> Việt Nam (`vietnam/`) -> Tôi (`vietnam/personal/`), thư mục `knowledge/` chuẩn format `{DD}-{MM}-*.md` và 5 tầng liên hệ thực tế; stocks-vn có knowledge docs, 3 banking mindsets và câu hỏi audit 04/10; các domain khác scaffolded
-- Last improvement: 2026-10-04 (chuẩn hóa cấu trúc cây vĩ mô Thế giới -> Việt Nam -> Tôi trong docs/macro-economics)
+- Knowledge domains: 5 — mỗi domain có `questions/` (`{DD}-{MM}-<slug>.md`); macro-economics cấu trúc cây Thế giới -> Việt Nam (`vietnam/`) -> Tôi (`vietnam/personal/`) tích hợp biểu đồ Mermaid toàn diện tại 3 README và các topic docs; thư mục `knowledge/` chuẩn format `{DD}-{MM}-*.md` và 5 tầng liên hệ thực tế; stocks-vn có knowledge docs, 3 banking mindsets và câu hỏi audit 04/10; các domain khác scaffolded
+- Last improvement: 2026-10-04 (tích hợp biểu đồ Mermaid trực quan hóa chuỗi truyền dẫn Thế giới -> Việt Nam -> Tôi trong docs/macro-economics)

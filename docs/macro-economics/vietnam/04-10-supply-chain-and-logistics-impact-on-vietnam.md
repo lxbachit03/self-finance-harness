@@ -47,7 +47,19 @@ Cơ chế truyền dẫn này bắt nguồn từ các biến cố địa chính 
 
 ## 4. Lan tỏa đến Tôi / Người Lao Động (Impact on Personal)
 
-Căng thẳng logistics và đứt gãy chuỗi cung ứng hàng hải tác động cụ thể đến túi tiền và công việc của người đi làm:
-* Đơn hàng xuất khẩu bị đình trệ khiến các nhà máy dệt may, da giày, chế biến gỗ, thủy sản phải giảm giờ làm, cắt giảm tăng ca hoặc sa thải bớt lao động.
-* Hàng tiêu dùng nhập khẩu (đồ điện tử, gia dụng, sữa, mỹ phẩm) tăng giá do chi phí cước tàu đội lên, trực tiếp đẩy chi phí sinh hoạt hàng tháng tăng.
-* Tham khảo chiến lược ứng phó và bảo toàn tài chính cá nhân tại: [Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
+```mermaid
+flowchart LR
+    L2["1. THẾ GIỚI (Level 2)<br/>Khủng hoảng Biển Đỏ & Kênh Suez bị nghẽn"]
+    VN["2. VIỆT NAM (vietnam/)<br/>Cước container vọt tăng & Thời gian giao hàng kéo dài"]
+    ME["3. TÔI (vietnam/personal/)<br/>Đình trệ tăng ca/việc làm & Giá hàng nhập khẩu leo thang"]
+
+    L2 -->|"Đổi hải trình vòng Mũi Hảo Vọng"| VN
+    VN -->|"Chi phí logistics & rủi ro đơn hàng XNK"| ME
+```
+
+### Mô tả Ngắn gọn & Reference Links:
+* **Từ Thế giới sang Việt Nam**: Biến cố tại các [Điểm nghẽn Hàng hải Quốc tế](../level-2-trade-commodities/geopolitics-and-maritime-chokepoints.md) khiến giá cước vận tải biển tăng 3–4 lần, làm đội chi phí vận chuyển của hàng hóa xuất khẩu Việt Nam sang Mỹ và EU.
+* **Từ Việt Nam đến Tôi**:
+  1. *Nguy cơ việc làm*: Đơn hàng gia công bị khách hàng nước ngoài ép giá hoặc trì hoãn khiến các doanh nghiệp dệt may, da giày, chế biến gỗ, thủy sản phải cắt giảm giờ làm, ngừng tăng ca, thu hẹp thu nhập của người lao động.
+  2. *Giá hàng hóa tăng*: Hàng tiêu dùng nhập khẩu nguyên chiếc chịu cước phí cao làm đội chi phí sinh hoạt.
+  3. *Kế hoạch dự phòng*: Xây dựng quỹ khẩn cấp 3–6 tháng chi phí và tập trung tích lũy tài sản thực theo: [Lộ trình Tích lũy Tài sản & Thoát bẫy Tiền tệ cho Người Lao động VN](personal/04-10-wage-earner-wealth-accumulation-and-escape.md).
