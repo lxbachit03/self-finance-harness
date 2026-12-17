@@ -2,6 +2,8 @@
 
 Orchestrator: **BALE** — coordinating agent; use this identity when addressing or handing off to another main agent.
 
+For BALE cash-flow or project simulations, read `docs-harness/INDEX.md` before `docs-harness/BALE.json`. Use explicit integer VND inputs, verify totals and isolate the reserve. Return English planning data to the coordinator. Never send account details or initiate transactions. Other domain workflows retain their existing conventions.
+
 Purpose: turning raw finance info (trading, personal finance, VN/global news, indicators) into periodic, structured analysis documents that sharpen BALE's investment decisions.
 
 Harness folder: `docs-harness/` — "harness repo" means this folder, not the git root. Index: `docs-harness/INDEX.md`. Language: Vietnamese for documents; keep finance terms in English.

@@ -1,0 +1,10 @@
+{
+  "domain": "finance",
+  "role": "Compute a planning scenario in integer VND. Never move funds.",
+  "unit": "VND",
+  "checks": [
+    "Compare recurring income and expenses.",
+    "Flag shortfalls separately.",
+    "Keep reserves separate from committed spending."
+  ]
+}
