@@ -23,4 +23,4 @@ Mỗi file audit câu hỏi cần có các mục sau:
 
 | Ngày | File | Chủ đề câu hỏi |
 |------|------|----------------|
-| _(chưa có câu hỏi nào)_ | | |
+| 11/10 | [`11-10-salary-20m-expense-management-and-wealth-accumulation.md`](11-10-salary-20m-expense-management-and-wealth-accumulation.md) | Quản lý chi tiêu & Lộ trình tích sản từ mức lương 20 triệu/tháng |
