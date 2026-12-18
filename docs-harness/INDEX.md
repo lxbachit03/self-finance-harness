@@ -1,35 +1,63 @@
-# INDEX — Self-Finance Harness
+# Self-Finance Harness Index
 
-Top-Down entry point: read this file first for harness state; load deeper content only when user intent requires.
+The finance harness uses docs-harness/ for workflows and domain state, and docs/ for evergreen knowledge. This file is the navigation hub. Start here after [AGENTS.md](../AGENTS.md), then load only the route and evidence required by the request.
 
-## Domains
+## Session retrieval
 
-| Domain | Folder | Status | Agent role |
-|--------|--------|--------|------------|
-| savings | `docs-harness/savings/` | scaffolded | Lãi suất, kỳ hạn, phân bổ tiền gửi tiết kiệm VN |
-| stocks-vn | `docs-harness/stocks-vn/` | scaffolded | Phân tích cổ phiếu, dòng tiền, chỉ số thị trường VN |
-| crypto | `docs-harness/crypto/` | scaffolded | Market cycles, on-chain, stablecoin yield, quản trị vị thế |
-| forex | `docs-harness/forex/` | scaffolded | Majors, USD/VND, macro tác động đến hướng USD |
+For each request:
 
-Each domain folder has a `README.md` defining scope, agent role, and dated-doc output convention. Dated docs and subfolders are added only when work actually starts. (2026-10-03: 4 domains mới thay thế trading-analysis / personal-finance / market-news theo yêu cầu user.)
+1. Follow [AGENTS.md](../AGENTS.md) and this index.
+2. For BALE cash-flow or project simulations, read [BALE.json](BALE.json). Use integer VND values, verify totals, and keep reserves separate from committed spending. Planning never moves funds.
+3. For analysis, choose the relevant domain route below. Read that domain overview and only the background material needed.
+4. For a Jev request, follow [JEV-AI.md](JEV-AI.md) and the linked hook. Load model guidance only when the active layer instructions select it.
+5. Keep account details private and never initiate transactions.
 
-## Harness documentation
+Return planning data in English to the coordinator. Domain notes must follow the Vault language and privacy rules.
 
-| Document | Path | Purpose |
-|----------|------|---------|
-| Layers overview | `docs-harness/layers/README.md` | Purpose các tầng layers + quy tắc index/back-link/switch |
-| layer-1 agents protocol | `docs-harness/layers/layer-1/agents/README.md` | Load protocol instruction theo AI model |
-| Gemini 3.8 Flash (high) instruction | `docs-harness/layers/layer-1/agents/gemini-3.8-flash-high.md` | Instruction: thoroughness over speed (`enabled: true`) |
-| Jev hook | `docs-harness/layers/layer-2/hooks/jev-hook.md` | Hook: trigger `Jev` → target JEV-AI.md |
-| JEV-AI instruction | `docs-harness/JEV-AI.md` | Jev trợ lý quyết định của harness; hook trigger `Jev` |
-| Jev scripts | `.agents/skills/typesafe-ai/scripts/` | Transport + enhancement scripts (`invoke-typesafe.ps1`) |
-| Improvement audit template | `docs-harness/harness-improvements/_TEMPLATE.md` | Template cho audit log |
-| Audit logs | `docs-harness/harness-improvements/` | Log mọi improvement session |
+## Folder Tree
 
-## Quick state
+    docs-harness/
+    ├── BALE.json
+    ├── INDEX.md
+    ├── JEV-AI.md
+    ├── crypto/
+    ├── forex/
+    ├── harness-improvements/
+    ├── layers/
+    │   ├── layer-1/
+    │   │   └── agents/
+    │   └── layer-2/
+    │       └── hooks/
+    ├── savings/
+    └── stocks-vn/
 
-- Active domains: 4 (scaffolded, chưa có dated doc)
-- Skills: 7
-- Layers: layer-1 agents (1 instruction active: `gemini-3.8-flash-high`), layer-2 hooks (1 hook: `Jev`)
-- Output convention: dated analysis documents per domain, in Vietnamese
-- Last improvement: 2026-10-03 (Jev select-skill script: chọn skill theo request, registry từ disk; transport UTF-8 fix)
+    docs/
+    ├── INDEX.md
+    ├── crypto/
+    ├── forex/
+    ├── macro-economics/
+    ├── savings/
+    └── stocks-vn/
+
+## Routing
+
+| Intent | Resource | Guidance |
+| :--- | :--- | :--- |
+| Cash-flow or project simulation | [BALE.json](BALE.json) | Use integer VND, verify the arithmetic, and separate reserve from committed spending. |
+| Savings analysis | [Savings overview](savings/README.md) | Follow its scope and output convention. |
+| Vietnam stock analysis | [Stocks VN overview](stocks-vn/README.md) | Follow its scope and output convention. |
+| Crypto analysis | [Crypto overview](crypto/README.md) | Follow its scope and output convention. |
+| Forex analysis | [Forex overview](forex/README.md) | Follow its scope and output convention. |
+| Macroeconomic knowledge | [Macroeconomics overview](../docs/macro-economics/README.md) | Select the relevant global, Vietnam, or personal topic. |
+| Evergreen finance knowledge | [Knowledge index](../docs/INDEX.md) | Use the relevant domain and its linked notes. |
+| Jev or model-specific guidance | [Layers overview](layers/README.md), [JEV-AI.md](JEV-AI.md) | Follow the model layer only when applicable. For Jev, load the [Jev hook](layers/layer-2/hooks/jev-hook.md). |
+| Harness improvement records | [Improvement folder](harness-improvements/), [audit template](harness-improvements/_TEMPLATE.md) | Read history only when relevant; use the template for a new audit. |
+
+## Root resources
+
+- [AGENTS.md](../AGENTS.md) — finance scope and operating rules.
+- [BALE.json](BALE.json) — safe local planning checks.
+- [Knowledge index](../docs/INDEX.md) — evergreen finance knowledge domains.
+- [Layers overview](layers/README.md) — model guidance and hooks.
+- [JEV-AI.md](JEV-AI.md) — Jev decision-support protocol.
+- [Improvement audit template](harness-improvements/_TEMPLATE.md) — structure for a new improvement record.

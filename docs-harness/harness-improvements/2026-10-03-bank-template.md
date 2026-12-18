@@ -4,11 +4,11 @@
 - [x] Tạo TEMPLATE.md cho scaffold bank folder cụ thể trong banks/, pattern mẫu MBB
 
 ## Changes
-| File | Action | Summary |
-|------|--------|---------|
+| File                                       | Action  | Summary                                                                           |
+| ------------------------------------------ | ------- | --------------------------------------------------------------------------------- |
 | `docs/stocks-vn/banking/banks/TEMPLATE.md` | created | 3 copy-paste skeletons (hub, analysis, management) + checklist + back-link depths |
-| `docs/stocks-vn/banking/banks/README.md` | edited | Trỏ tới TEMPLATE.md |
-| `docs/INDEX.md` | edited | Last improvement |
+| `docs/stocks-vn/banking/banks/README.md`   | edited  | Trỏ tới TEMPLATE.md                                                               |
+| `docs/INDEX.md`                            | edited  | Last improvement                                                                  |
 
 ## Jev judgments (jev-1.13.0, 1 request / 2 questions)
 | Question | Type | Answer | Agent action |
