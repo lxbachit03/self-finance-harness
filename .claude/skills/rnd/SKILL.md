@@ -30,7 +30,7 @@ R&D/<slug>-research/
 `<Report title>` names the verdict as a claim in English, ASCII characters only
 ("Graphify gains stars fast but does not fit the harness yet"); the notes folder
 repeats it exactly. The report's H1 states the same claim in Vietnamese.
-[R&D/graphify-research/](../../../R&D/graphify-research/) is the reference example.
+Use the output tree above as the template; an existing study is not required.
 
 ## 1. Scope the target
 

@@ -27,9 +27,8 @@ and ledger updates with Rocq. Check real behavior separately.
 
 For Permission Epoch, check the `worker-authority` registry entry.
 For the separate constraint model use `harness-permissions`.
-In the base repository, use the
-[phase 1 inputs and commands](<../../../../R&D/formal-methods-skills-research/research_notes/Formal%20methods%20skills%20need%20a%20Harness%20pilot%20before%20adoption/epoch-alignment.md>)
-when present. Use `epoch-guards.json` for order decisions. The default
+If a local pilot is present, use its phase 1 inputs and commands. Use
+`epoch-guards.json` for order decisions. The default
 Z3 policy model covers different actions. If the pilot is absent, find
 the local model or describe the missing translation. Prior results only
 describe the revision and inputs that produced them.
