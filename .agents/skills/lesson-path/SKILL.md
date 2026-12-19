@@ -21,9 +21,6 @@ Lessons/<slug>/
 └── <slug>.html        # built from the data; never edit it by hand
 ```
 
-[Lessons/base-harness-repo/](../../../Lessons/base-harness-repo/) is the reference
-example: read its `lesson-data.json` before writing your own.
-
 ## 1. Scope the source
 
 Fix the source exactly: local path, or canonical URL with the commit, version or date
