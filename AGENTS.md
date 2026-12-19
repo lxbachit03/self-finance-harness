@@ -1,32 +1,23 @@
-# Self-Finance Harness
+# Agent Instructions
 
-Orchestrator: **BALE** — coordinating agent; use this identity when addressing or handing off to another main agent.
+<!-- HARNESS:BEGIN -->
+At every session start, including worker sessions, read
+[docs-harness/INDEX.md](docs-harness/INDEX.md) and run every step of its
+Session retrieval before the first tool call or answer for the task, whatever
+the request's size: a one-line question or a read-only lookup runs them too.
+If INDEX cannot be read, report the gap and pause task work.
+<!-- HARNESS:END -->
 
-For BALE cash-flow or project simulations, read `docs-harness/INDEX.md` before `docs-harness/BALE.json`. Use explicit integer VND inputs, verify totals and isolate the reserve. Return English planning data to the coordinator. Never send account details or initiate transactions. Other domain workflows retain their existing conventions.
+## Repeated User requests
 
-Purpose: turning raw finance info (trading, personal finance, VN/global news, indicators) into periodic, structured analysis documents that sharpen BALE's investment decisions.
+When the User asks for the same action a second time in a session, ask whether
+to add it as a rule in this file. After a yes, write the rule with
+`improve-harness`; after a no, the question for that action is closed. A
+delegated worker reports the repeat to its coordinator instead of asking.
 
-Harness folder: `docs-harness/` — "harness repo" means this folder, not the git root. Index: `docs-harness/INDEX.md`. Language: Vietnamese for documents; keep finance terms in English.
+## Length of this file
 
-## Skills
-
-- **goal-griller** — use when goal mode, `/goal`, `create_goal`, autonomous work, or pre-goal interview.
-- **init-harness** — use when AGENTS.md is empty or harness needs re-initialization.
-- **improve-self-finance-harness** — use when user asks to audit/improve the harness itself (description in frontmatter is empty; treat the skill as WIP).
-- **typesafe-ai** — use when a feature needs programmable AI judgment (TypeSafe / Jev) or AI-primitive design.
-- **utilizing-tools-agy** — use when asked to pick/leverage AGY built-in tools, MCPs, or skills.
-- **writing-for-agents** — use when writing or editing skills, AGENTS.md, CLAUDE.md, or agent-facing docs.
-- **enhance-jev-ai** — user-invoked (`$enhance-jev-ai`): enhance Jev for this harness per user intent with custom scripts (written to `.agents/skills/typesafe-ai/scripts/`).
-
-## Mindsets
-
-- **Top-Down** — read `docs-harness/INDEX.md` before loading deeper content; load only what user intent requires.
-- **Model layer** — when the session runs on an AI model that has a matching file in `docs-harness/layers/layer-1/agents/` with frontmatter `enabled: true`, load only that file into context (protocol: `docs-harness/layers/layer-1/agents/README.md`); never load other models' instructions.
-- **Hook: Jev** — when user calls "Jev": load `docs-harness/JEV-AI.md` and follow its protocol (uses skill `typesafe-ai`). Hook: `docs-harness/layers/layer-2/hooks/jev-hook.md`.
-
-## Conventions
-
-- `docs-harness/` is organized by domain folders (`savings/`, `stocks-vn/`, `crypto/`, `forex/`); each domain has a `README.md` defining scope and output convention; subfolders and dated docs are added only when work actually starts.
-- Periodic analysis output goes in its domain folder as a dated document; index and summary state live in `INDEX.md`.
-- On harness status check: read `docs-harness/INDEX.md` and report current state from it.
-- Commits require explicit user approval.
+When this file is longer than 50 lines, ask whether to move its rules into
+`docs-harness/project-constraints/`. After a yes, add each rule there as a
+constraint and cut this file to the harness block; after a no, the question is
+closed.

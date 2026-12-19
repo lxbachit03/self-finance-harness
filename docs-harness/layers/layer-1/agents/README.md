@@ -1,37 +1,23 @@
-# layer-1 — agents (instruction theo AI model)
+# Layer 1 Agents
 
-Back-link: [INDEX.md](../../../INDEX.md) · [layers README](../../README.md)
+Model-specific add-on prompts, one file per exact model identifier, for
+example `gemini-3.8-flash-high.md`.
 
-Custom instruction cho từng AI model cụ thể. Mỗi file là một instruction áp dụng cho đúng một model+effort.
+[layers/README.md](../../README.md) owns the matching and loading rules.
 
-## Naming
+- [DeepSeek V4.1 Flash, max](deepseek-v4.1-flash-max.md)
+- [Gemini 3.8 Flash, high](gemini-3.8-flash-high.md)
+- [reasons-and-purposes.md](reasons-and-purposes.md): why each add-on exists.
+  Like this README, it never matches a model identifier and never loads.
 
-`<model-id>-<effort>.md`, lowercase, hyphenated — vd `gemini-3.8-flash-high.md` (Gemini 3.8 Flash, effort high).
+## Adding a model-specific add-on prompt
 
-## Load protocol (agent tự thực hiện, không cần user authority)
-
-1. Xác định model + effort của session hiện tại (từ session/system info, hoặc user khai báo rõ).
-2. Tìm file `<model-id>-<effort>.md` trong folder này.
-3. **Chỉ match đúng model đang dùng** — không load instruction của model khác.
-4. File tồn tại **và** frontmatter `enabled: true` → load nội dung file vào context ngay khi bắt đầu session.
-5. File không tồn tại, hoặc `enabled: false` → không load gì, làm việc bình thường.
-
-## Công tắc của user
-
-Mở file instruction, đổi `enabled` trong frontmatter (`true` = bật, `false` = tắt). Không có file trung tâm — mỗi file tự quản switch của nó.
-
-## Template cho instruction file mới
-
-```markdown
----
-enabled: true
----
-
-# [Model name] (effort: [X]) — [mục tiêu ngắn]
-
-Back-link: [INDEX.md](../../../INDEX.md)
-
-[Phạm vi áp dụng: session nào, không thay đổi gì]
-
-[Instruction body]
-```
+1. Confirm the runtime's exact model and effective effort. Use the model
+   ID alone when the runtime omits effort. Use kebab-case for the filename.
+2. Create `docs-harness/layers/layer-<N>/agents/<identifier>.md`. Use a new
+   layer only for a separately ordered stage. Keep `agents/` flat. The
+   User excluded provider subfolders and family-wide instructions on
+   2026-09-26.
+3. Give `## Activation` one enable checkbox. Only the User changes it.
+   Optionally record the reason in `agents/reasons-and-purposes.md`.
+   Reserve model identifiers for loadable prompts.

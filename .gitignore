@@ -1,7 +1,8 @@
-# Override ~/.gitignore_global so this repo tracks its own harness files
-!docs-harness/
-!AGENTS.md
-!.agents/skills/goal-griller/
-!.agents/skills/typesafe-ai/
-!.agents/skills/utilizing-tools-agy/
-!.agents/skills/writing-for-agents/
+# No file in this repository is ignored (User decision 2026-10-05, #046).
+# The global excludes file on this machine targets other repositories; this
+# rule re-includes everything it would hide here.
+!*
+
+# Local clones used as test sources; only the README is tracked.
+/mock-sources/*
+!/mock-sources/README.md

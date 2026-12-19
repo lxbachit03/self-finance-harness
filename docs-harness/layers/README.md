@@ -1,20 +1,27 @@
-# Layers
+# Model add-ons and hooks
 
-Back-link: [INDEX.md](../INDEX.md)
+At [session start](../INDEX.md#session-retrieval), follow the read list
+for your model and host. Apply layers cumulatively and report conflicts.
+Only the User changes activation switches.
 
-Instruction files mà AI agent load vào context. Mỗi layer là một tầng scope riêng biệt; layer mới chỉ được thêm khi có nhu cầu thực tế.
+## Loading procedure
 
-- **layer-1** — instruction theo AI model cụ thể (`layer-1/agents/`)
-- **layer-2** — hooks: user-triggered loads (`layer-2/hooks/`); mỗi hook một file `<trigger>-hook.md` chứa cặp trigger → target
+Use the runtime's exact model and effort without asking the User.
+Announce each selected add-on's path before reading it. Without a read
+list, walk `layer-<N>/` in numeric order. In each layer select the
+enabled exact add-on, then check hooks against that layer's
+`hooks/README.md` for activation and scope. If the model is unknown,
+skip add-ons and still check hooks. Report the gap only if it affects
+the task.
 
-## Quy tắc cho mọi .md trong layers/
+## Model-specific file matching
 
-1. **Index** — file phải có entry trong bảng Harness documentation của `INDEX.md`.
-2. **Back-link** — ngay dưới tiêu đề, file có dòng `Back-link: [INDEX.md](...)` theo relative path đúng độ sâu (vd `../INDEX.md`, `../../INDEX.md`, `../../../INDEX.md`).
-3. **Switch** — frontmatter `enabled: true|false` là công tắc do user quyết định; áp dụng cho instruction files (file không phải README). `enabled: false` hoặc thiếu frontmatter → agent không load.
+Match `agents/<model-and-effort>.md` in kebab-case, using just the model
+ID when effort is unavailable. Exclude `README.md` and
+`reasons-and-purposes.md`. The first checkbox under `## Activation`
+controls loading. An add-on without a checkbox stays enabled.
 
-## Thêm hook mới (layer-2)
-
-1. Tạo `layer-2/hooks/<trigger>-hook.md` — bảng trigger → target (+ note).
-2. Thêm trigger map tương ứng vào AGENTS.md — một dòng per hook; chuyển sang registry-read khi hooks nhiều hơn 2-3.
-3. Target file phải có entry trong INDEX.md + back-link.
+For [authoring](layer-1/agents/README.md#adding-a-model-specific-add-on-prompt)
+use the existing model guide. Platform rules belong in
+[Claude instructions](../claude-instructions/README.md) or
+[Antigravity instructions](../agy-instructions/README.md).
