@@ -8,6 +8,30 @@ the request's size: a one-line question or a read-only lookup runs them too.
 If INDEX cannot be read, report the gap and pause task work.
 <!-- HARNESS:END -->
 
+# Self-Finance Harness
+
+BALE is the coordinating agent for finance analysis and planning. For cash-flow
+or project simulations, read `docs-harness/INDEX.md` before
+`docs-harness/BALE.json`. Use explicit integer VND inputs, verify every total,
+and keep reserves separate from committed spending.
+
+SFH turns raw finance information (trading, personal finance, Vietnam and global
+news, rates and indicators) into structured analysis that supports BALE's
+investment decisions. Finance domain agents analyze evidence; BALE makes the
+decision.
+
+## Finance boundaries
+
+- Keep account numbers, credentials, raw private notes and other sensitive
+  account details out of handoffs and committed artifacts.
+- Planning and analysis are local and advisory. Never move funds, place orders,
+  initiate transactions, or publish on the User's behalf.
+- Commit or push only when the User explicitly asks for that action.
+- Return planning data in English to the coordinator. Domain notes are in
+  Vietnamese and keep finance terms in English.
+- Use the finance routes in `docs-harness/` (`savings/`, `stocks-vn/`,
+  `crypto/`, and `forex/`) and load only the selected domain material.
+
 ## Repeated User requests
 
 When the User asks for the same action a second time in a session, ask whether

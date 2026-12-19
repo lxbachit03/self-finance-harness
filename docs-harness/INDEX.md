@@ -1,6 +1,7 @@
-# Harness Index
+# Self-Finance Harness Index
 
-Start here after `AGENTS.md`, before other repository documents.
+Start here after `AGENTS.md`, before other repository documents. SFH uses the
+shared Base Harness retrieval and proof workflow with finance-specific routing.
 
 ## Session retrieval
 
@@ -38,10 +39,22 @@ Load bodies as needed, including proposals with their ticket or plan.
 Read completed history only by request or dependency. Before resuming
 an experiment, check its scope and decision. Current policy governs.
 
+## Finance operating context
+
+For BALE cash-flow or project simulations, read [BALE.json](BALE.json). Use
+explicit integer VND values, verify arithmetic totals, keep reserves separate
+from committed spending, and never move funds or initiate transactions.
+
+For analysis, select one finance route below and read only that domain's
+overview and the evidence needed for the request. Keep account details and raw
+private notes out of handoffs. Finance domain notes are Vietnamese; planning
+data returned to the coordinator is English.
+
 ## Folder Tree
 
 ```text
 docs-harness/
+├── BALE.json
 ├── agy-instructions/
 ├── harness-constraints/
 ├── claude-instructions/
@@ -128,6 +141,10 @@ They await approval and do not apply.
 
 | Folder | Read when |
 | :--- | :--- |
+| [savings/](savings/README.md) | Savings rates, terms, liquidity and VND/USD/EUR deposit allocation. |
+| [stocks-vn/](stocks-vn/README.md) | Vietnam equities, indexes, sectors, cash flow and portfolio risk. |
+| [crypto/](crypto/README.md) | Crypto cycles, on-chain indicators, funding, narratives and position risk. |
+| [forex/](forex/README.md) | Major pairs, USD/VND, Fed/macro effects and FX scenarios. |
 | [harness-improvements/](harness-improvements/) `[IMPROVE_HARNESS]` | Changing Harness guidance, tools, routing or workflows, or locating a record from `#015`. See completed plans for `#002`–`#014`. |
 | [plans/](plans/README.md) | Work spans sessions, contributors or dependencies, or needs recovery. |
 | [plans/active/](plans/active/README.md) | Resuming or coordinating work. None indexed. |
