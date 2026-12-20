@@ -50,8 +50,7 @@ because its subject overlaps:
 - `domain/`: confirmed or uncertain project/domain knowledge.
 - [formal-verification/](formal-verification/README.md) tracks models and
   the inputs covered by previous verification results.
-- [`../harness-improvements/`](../harness-improvements/README.md) (at the repository
-  root): the routing category for improvements to agent guidance, tools, runbooks, or
+- [Local improvement history](harness-improvements/README.md): the routing category for improvements to agent guidance, tools, runbooks, or
   validation.
 - `agy-instructions/`: instructions for working on Antigravity (AGY), read at
   session start by Antigravity host sessions.

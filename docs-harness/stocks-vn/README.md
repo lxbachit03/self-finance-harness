@@ -14,7 +14,7 @@ Agent hỗ trợ phân tích cơ bản/kỹ thuật, tóm tắt dòng tiền, ki
 
 ## Kiến thức nền
 
-Kiến thức, lý thuyết, phương pháp giao dịch thuộc domain này: [docs/stocks-vn/](../../docs/stocks-vn/) (knowledge base). Khi viết phân tích dated doc, load tài liệu liên quan từ đó.
+Xem [lịch sử kho kiến thức](../harness-improvements/2026-10-03-docs-knowledge-base.md). Bản hiện tại không có `docs/stocks-vn/`. Đọc mục lục cũ bằng `git show bbd5dc1916cf2fcfdadf802e5f284a7f14e2852c:docs/stocks-vn/README.md` từ gốc SFH. Kiểm tra lại nguồn hiện hành trước khi dùng cho phân tích.
 
 ## Output convention
 

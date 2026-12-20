@@ -14,7 +14,7 @@ Agent theo dõi chu kỳ thị trường, tổng hợp luận điểm bull/bear,
 
 ## Kiến thức nền
 
-Kiến thức, lý thuyết, phương pháp giao dịch thuộc domain này: [docs/crypto/](../../docs/crypto/) (knowledge base). Khi viết phân tích dated doc, load tài liệu liên quan từ đó.
+Xem [lịch sử kho kiến thức](../harness-improvements/2026-10-03-docs-knowledge-base.md). Bản hiện tại không có `docs/crypto/`. Đọc mục lục cũ bằng `git show bbd5dc1916cf2fcfdadf802e5f284a7f14e2852c:docs/crypto/README.md` từ gốc SFH. Kiểm tra lại nguồn hiện hành trước khi dùng cho phân tích.
 
 ## Output convention
 

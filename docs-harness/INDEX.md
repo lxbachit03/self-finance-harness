@@ -69,6 +69,8 @@ docs-harness/
 │   └── layer-2/
 │       └── hooks/
 │           └── search-worker-gate/
+├── domain/
+├── formal-verification/
 ├── onboarding/
 ├── plans/
 │   ├── active/
@@ -107,6 +109,8 @@ before editing INDEX or creating, moving or reclassifying a resource.
 Read-only work reports drift without repair.
 
 ## Root resources
+
+- [Outside reviewers](AGENTS-CODE-REVIEW.md) for cross-provider review.
 
 - [README.md](README.md)
 - Read [work shape, proof and completion](harness-constraints/1120-work-shape-proof-completion.md)
@@ -155,5 +159,7 @@ They await approval and do not apply.
 | [layers/](layers/README.md) | Step 4. [Layer 1](layers/layer-1/README.md) and [add-ons](layers/layer-1/agents/README.md), [Layer 2](layers/layer-2/README.md) and [hooks](layers/layer-2/hooks/README.md). |
 | [claude-instructions/](claude-instructions/README.md) | Claude model or platform, step 5. |
 | [agy-instructions/](agy-instructions/README.md) | Antigravity, step 5. |
+| [domain](domain/README.md) | Check domain claims and change impact. |
+| [formal-verification](formal-verification/README.md) | Check registry coverage and evidence. |
 | [onboarding/](onboarding/README.md) | `$onboarding` or one flow. Load only that workspace. |
 | [templates/](templates/README.md) | Creating resources, choosing templates or checking IDs and metadata. Exclude example scaffolds from records. |

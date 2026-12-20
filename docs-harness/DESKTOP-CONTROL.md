@@ -2,7 +2,7 @@
 
 Read this file when a task drives a web page or a Windows app through its UI. It
 says which tool each host uses. User choice, 2026-12-07
-([#130](../harness-improvements/1207-desktop-control-routing.md)). Historical
+([#130](https://github.com/lxbachit03/base-harness-repo/blob/f7d02329ae114dbe565e17a58baf7d7418949e20/harness-improvements/1207-desktop-control-routing.md)). Historical
 tool studies are kept in the Base Harness, not this finance-domain Harness.
 
 ## Which tool
